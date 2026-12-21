@@ -1,0 +1,45 @@
+<p>The related notions of <em>coordinates</em> and <em>dimension</em> are a major theme of this course. Here's how I think of these two ideas:</p>
+<p class="indent"><em>A coordinate system is a list of numbers that you can use to navigate. The dimension of an object is how many coordinates are required for this to work.</em></p>
+<p>For example:</p>
+<ul>
+<li>navigating on the plane can be done using <strong>two</strong> numbers: the x and y coordinates. The plane is <strong>two-dimensional</strong>.</li>
+<li>navigating on the surface of the earth can be done using <strong>two</strong> numbers: latitude and longitude. (We're very used to treating this example as being the same as the previous one -- but it's actually quite different!) The surface of the earth is <strong>two-dimensional.</strong>
+</li>
+<li>navigating an airplane takes <strong>three </strong>numbers: the latitude, the longitude, and the altitude. So airplanes move in <strong>three-dimensional</strong> space. (This isn't the same as the <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>x</mi><mo separator="true">,</mo><mi>y</mi><mo separator="true">,</mo><mi>z</mi></mrow><annotation encoding="application/x-tex">x,y,z</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal">x</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0359em;">y</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.044em;">z</span></span></span></span>  coordinate system we're used to -- think about why not.)</li>
+</ul>
+<div class="center"> <div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/rrKtpLv5qws" title="Calculus BLUE video rrKtpLv5qws"></iframe><a href="https://www.youtube.com/watch?v=rrKtpLv5qws">Open on YouTube</a></div></div>
+<p>You can think of a coordinate system as giving a <em>grid system</em> on the object in question. We're all familiar with the xy grid, which consists of vertical (x=c) and horizontal (y=c) lines. Here's the grid system for latitude and longitude:</p>
+<p class="center"><img alt="Globe showing latitude and longitude lines over the northern hemisphere" loading="lazy" src="{{root}}assets/img/coordinates-northern-hemisphere-navigation-3x.png" width="255"/></p>
+<p>A <em>linear</em> coordinate system is one that starts from the standard coordinates and transforms it by a linear transformation.</p>
+<p class="indent"><strong>Orthogonal coordinates</strong> are ones with a right-angled grid. Lengths might get distorted.<br/><strong>Orthonormal coordinates</strong> are ones with a right-angled grid which doesn't distort lengths.</p>
+<p>For example, the New York City street coordinate system is orthogonal (Streets and Avenues are perpendicular to one another) but not orthonormal (the distance between consecutive Streets is a lot shorter than the distance between consecutive Avenues).</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/3DMRJ2Ur3FY" title="Calculus BLUE video 3DMRJ2Ur3FY"></iframe><a href="https://www.youtube.com/watch?v=3DMRJ2Ur3FY">Open on YouTube</a></div></div>
+<p>A linear coordinate system is described by giving a list of vectors, called a <strong>basis</strong>, which allows us to express each vector in exactly one way as a weighted sum of the basis vectors. (The standard basis is one of these.)</p>
+<p>The nice thing about orthonormal coordinate systems is that the coordinates of a given vector are really easy to compute: just take a dot product with each of the corresponding basis vectors.</p>
+
+<p>Now, let's say we want to go back and forth between different coordinate systems, say you have a list of places in to visit in Manhattan listed according to latitude and longitude, but you'd like to take a taxi so you need to specify the street address. We might want to develop a dictionary, like:</p>
+<table>
+<tbody>
+<tr>
+<td>latitude &amp; longitude</td>
+<td>NYC street address</td>
+</tr>
+<tr>
+<td><a href="https://goo.gl/maps/Ucv6iMHatsAMARms7">40°44'54"N 73°59'08"W</a></td>
+<td>20 W 34th Street</td>
+</tr>
+<tr>
+<td><a href="https://goo.gl/maps/Qe1CWNn8PTHcxrzg8">40°46'46"N 73°57'48"W</a></td>
+<td>1000 5th Avenue</td>
+</tr>
+<tr>
+<td><a href="https://goo.gl/maps/EuxwHMVGnxdwUBXE7">40°48'58"N 73°56'30"W</a></td>
+<td>140 W 137th Street</td>
+</tr>
+</tbody>
+</table>
+<p>As with pretty much everything in linear algebra, <strong>this dictionary can be represented as a matrix.</strong></p>
+<p>Here's prof/g's take:</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/hLeVNtxQSGM" title="Calculus BLUE video hLeVNtxQSGM"></iframe><a href="https://www.youtube.com/watch?v=hLeVNtxQSGM">Open on YouTube</a></div></div>
+<p>Here's a fun change-of-coordinates problem. Any point in space can be described with its yaw <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>α</mi></mrow><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:0.4306em;"></span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span></span></span></span> , its pitch <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>β</mi></mrow><annotation encoding="application/x-tex">\beta</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0528em;">β</span></span></span></span> , and its roll <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>γ</mi></mrow><annotation encoding="application/x-tex">\gamma</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:0.625em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span></span></span></span> . Given a triple <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo stretchy="false">(</mo><mi>α</mi><mo separator="true">,</mo><mi>β</mi><mo separator="true">,</mo><mi>γ</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">(\alpha,\beta,\gamma)</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0037em;">α</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0528em;">β</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.0556em;">γ</span><span class="mclose">)</span></span></span></span> , what are the ordinary coordinates of the point with that yaw, pitch, and roll? Again, a matrix is going to be involved.</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/TE76XoaIWw0" title="Calculus BLUE video TE76XoaIWw0"></iframe><a href="https://www.youtube.com/watch?v=TE76XoaIWw0">Open on YouTube</a></div></div>

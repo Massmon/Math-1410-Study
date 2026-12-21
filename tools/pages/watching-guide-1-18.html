@@ -1,0 +1,17 @@
+<p><strong>Here's the big list of tricks for computing determinants!</strong></p>
+<p>The idea is this: given a matrix, we'll try to manipulate it into a simpler matrix whose determinant is easier to compute. By keeping track of the simplification steps, we'll be able to reverse-engineer what the determinant of the original matrix must have been.</p>
+<p>What kind of matrix is "simpler"? The simplest, for our purposes of computing a determinant, is a triangular matrix.</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/5BhA9rUfejs" title="Calculus BLUE video 5BhA9rUfejs"></iframe><a href="https://www.youtube.com/watch?v=5BhA9rUfejs">Open on YouTube</a></div></div>
+<p>We have already seen that any matrix can be row-reduced into a triangular matrix. So we need to figure out what effect the row operations have on the determinant.</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/3ucZzet3EXw" title="Calculus BLUE video 3ucZzet3EXw"></iframe><a href="https://www.youtube.com/watch?v=3ucZzet3EXw">Open on YouTube</a></div></div>
+<p>The effects are these:</p>
+<ul>
+<li>swapping rows results in a minus sign.</li>
+<li>adding rows has no effect.</li>
+<li>multiplying a row by <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span>  multiplies the determinant by <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>k</mi></mrow><annotation encoding="application/x-tex">k</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:0.6944em;"></span><span class="mord mathnormal" style="margin-right:0.0315em;">k</span></span></span></span> .</li>
+</ul>
+<p>(These all have pretty good geometric explanations.)</p>
+<p>Here's an example of using row-reduction to compute the determinant of a matrix:</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/whv0DE4CqJ4" title="Calculus BLUE video whv0DE4CqJ4"></iframe><a href="https://www.youtube.com/watch?v=whv0DE4CqJ4">Open on YouTube</a></div></div>
+<p>Really, this still captures the entire thing:</p>
+<p class="center"><img alt="Slide of an algorithm for determinants: row reduce to triangular form, take the product of the diagonal, adjust for row switches and rescalings" loading="lazy" src="{{root}}assets/img/screenshot-2021-02-03-173451.png" width="479"/>  </p>

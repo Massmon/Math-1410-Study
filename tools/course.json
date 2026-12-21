@@ -1,0 +1,7231 @@
+{
+ "weeks": [
+  {
+   "n": 1,
+   "title": "Points & Vectors",
+   "rows": [
+    {
+     "ids": [
+      "1.1"
+     ],
+     "bonus": false,
+     "title": "Lines & Planes"
+    },
+    {
+     "ids": [
+      "1.2"
+     ],
+     "bonus": false,
+     "title": "Curves & Surfaces"
+    },
+    {
+     "ids": [
+      "1.3"
+     ],
+     "bonus": false,
+     "title": "Coordinates"
+    },
+    {
+     "ids": [
+      "1.4"
+     ],
+     "bonus": false,
+     "title": "Vectors"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Vector Calculus",
+   "rows": [
+    {
+     "ids": [
+      "1.5"
+     ],
+     "bonus": false,
+     "title": "The Dot Product"
+    },
+    {
+     "ids": [
+      "1.6"
+     ],
+     "bonus": false,
+     "title": "The Cross Product"
+    },
+    {
+     "ids": [
+      "1.7"
+     ],
+     "bonus": false,
+     "title": "Intro to Vector Calculus"
+    },
+    {
+     "ids": [
+      "1.8"
+     ],
+     "bonus": false,
+     "title": "Vector Calculus & Motion"
+    },
+    {
+     "ids": [
+      "1.interlude"
+     ],
+     "bonus": false,
+     "title": "Interlude"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Matrix Algebra",
+   "rows": [
+    {
+     "ids": [
+      "1.9"
+     ],
+     "bonus": false,
+     "title": "Matrices"
+    },
+    {
+     "ids": [
+      "1.10"
+     ],
+     "bonus": false,
+     "title": "Matrix Algebra"
+    },
+    {
+     "ids": [
+      "1.11"
+     ],
+     "bonus": false,
+     "title": "Matrices & Equations"
+    },
+    {
+     "ids": [
+      "1.12"
+     ],
+     "bonus": false,
+     "title": "Row Reduction"
+    },
+    {
+     "ids": [
+      "1.13"
+     ],
+     "bonus": false,
+     "title": "Inverse Matrices"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Linear Transformations",
+   "rows": [
+    {
+     "ids": [
+      "1.14"
+     ],
+     "bonus": false,
+     "title": "Linear Transformations"
+    },
+    {
+     "ids": [
+      "1.15"
+     ],
+     "bonus": false,
+     "title": "Coordinate Changes"
+    },
+    {
+     "ids": [
+      "1.16"
+     ],
+     "bonus": false,
+     "title": "Algebraic Determinants"
+    },
+    {
+     "ids": [
+      "1.17"
+     ],
+     "bonus": false,
+     "title": "Geometric Determinants"
+    },
+    {
+     "ids": [
+      "1.18"
+     ],
+     "bonus": false,
+     "title": "Computing Determinants"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "The Derivative",
+   "rows": [
+    {
+     "ids": [
+      "2.1",
+      "2.2"
+     ],
+     "bonus": false,
+     "title": "Multivariate Functions / Partial Derivatives"
+    },
+    {
+     "ids": [
+      "2.3"
+     ],
+     "bonus": false,
+     "title": "The Derivative"
+    },
+    {
+     "ids": [
+      "2.4"
+     ],
+     "bonus": false,
+     "title": "Differentiation"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Differentiation",
+   "rows": [
+    {
+     "ids": [
+      "2.5"
+     ],
+     "bonus": false,
+     "title": "The Chain Rule"
+    },
+    {
+     "ids": [
+      "2.6"
+     ],
+     "bonus": false,
+     "title": "Differentiation Rules"
+    },
+    {
+     "ids": [
+      "2.7"
+     ],
+     "bonus": false,
+     "title": "The Inverse Function Theorem"
+    },
+    {
+     "ids": [
+      "2.8"
+     ],
+     "bonus": false,
+     "title": "The Implicit Function Theorem"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Approximation",
+   "rows": [
+    {
+     "ids": [
+      "2.9"
+     ],
+     "bonus": false,
+     "title": "Gradients"
+    },
+    {
+     "ids": [
+      "2.10"
+     ],
+     "bonus": false,
+     "title": "Tangent Spaces"
+    },
+    {
+     "ids": [
+      "2.11"
+     ],
+     "bonus": false,
+     "title": "Linearization"
+    },
+    {
+     "ids": [
+      "2.12",
+      "2.13"
+     ],
+     "bonus": false,
+     "title": "Taylor Series / Computing Taylor Series"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "Optimization",
+   "rows": [
+    {
+     "ids": [
+      "2.14"
+     ],
+     "bonus": false,
+     "title": "Optimization"
+    },
+    {
+     "ids": [
+      "2.16"
+     ],
+     "bonus": false,
+     "title": "Game Theory & Nash Equilibria"
+    },
+    {
+     "ids": [
+      "2.17"
+     ],
+     "bonus": false,
+     "title": "Constrained Optimization"
+    },
+    {
+     "ids": [
+      "2.18",
+      "2.19"
+     ],
+     "bonus": false,
+     "title": "The Lagrange Multiplier / Using the Lagrange Method"
+    },
+    {
+     "ids": [
+      "2.15"
+     ],
+     "bonus": true,
+     "title": "Linear Regression"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "title": "Integrals & Averages",
+   "rows": [
+    {
+     "ids": [
+      "3.1"
+     ],
+     "bonus": false,
+     "title": "Defining Integrals"
+    },
+    {
+     "ids": [
+      "3.2"
+     ],
+     "bonus": false,
+     "title": "The Fubini Theorem"
+    },
+    {
+     "ids": [
+      "3.3"
+     ],
+     "bonus": false,
+     "title": "Double Integrals"
+    },
+    {
+     "ids": [
+      "3.4"
+     ],
+     "bonus": false,
+     "title": "Triple Integrals"
+    },
+    {
+     "ids": [
+      "3.5"
+     ],
+     "bonus": false,
+     "title": "Averages"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "title": "Mass & Probability",
+   "rows": [
+    {
+     "ids": [
+      "3.6"
+     ],
+     "bonus": false,
+     "title": "Centroids & Centers"
+    },
+    {
+     "ids": [
+      "3.7"
+     ],
+     "bonus": false,
+     "title": "Moments of Inertia"
+    },
+    {
+     "ids": [
+      "3.10"
+     ],
+     "bonus": false,
+     "title": "Probability & Integration"
+    },
+    {
+     "ids": [
+      "3.11"
+     ],
+     "bonus": false,
+     "title": "Multiple Random Variables"
+    },
+    {
+     "ids": [
+      "3.8"
+     ],
+     "bonus": true,
+     "title": "The Inertia Matrix"
+    },
+    {
+     "ids": [
+      "3.9"
+     ],
+     "bonus": true,
+     "title": "Solid Body Mechanics"
+    },
+    {
+     "ids": [
+      "3.12"
+     ],
+     "bonus": true,
+     "title": "Covariance Matrices"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "title": "Changing Coordinates",
+   "rows": [
+    {
+     "ids": [
+      "3.13"
+     ],
+     "bonus": false,
+     "title": "Cylindrical Coordinates"
+    },
+    {
+     "ids": [
+      "3.14"
+     ],
+     "bonus": false,
+     "title": "Spherical Coordinates"
+    },
+    {
+     "ids": [
+      "3.15"
+     ],
+     "bonus": false,
+     "title": "Changes of Variables"
+    },
+    {
+     "ids": [
+      "3.16"
+     ],
+     "bonus": false,
+     "title": "Choosing Coordinates"
+    },
+    {
+     "ids": [
+      "3.17"
+     ],
+     "bonus": false,
+     "title": "Surface Integrals"
+    },
+    {
+     "ids": [
+      "3.18"
+     ],
+     "bonus": true,
+     "title": "Gaussians Redux"
+    },
+    {
+     "ids": [
+      "3.19"
+     ],
+     "bonus": true,
+     "title": "Data & Dimension"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "title": "Path Integrals",
+   "rows": [
+    {
+     "ids": [
+      "4.1"
+     ],
+     "bonus": false,
+     "title": "Fields"
+    },
+    {
+     "ids": [
+      "4.2"
+     ],
+     "bonus": false,
+     "title": "Path Integrals"
+    },
+    {
+     "ids": [
+      "4.3"
+     ],
+     "bonus": false,
+     "title": "Integrating 1-Forms"
+    },
+    {
+     "ids": [
+      "4.4"
+     ],
+     "bonus": false,
+     "title": "Independence of Path"
+    },
+    {
+     "ids": [
+      "4.5"
+     ],
+     "bonus": false,
+     "title": "Work, Circulation, & Flux"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "title": "Differential Forms",
+   "rows": [
+    {
+     "ids": [
+      "4.6"
+     ],
+     "bonus": false,
+     "title": "Green's Theorem"
+    },
+    {
+     "ids": [
+      "4.7"
+     ],
+     "bonus": false,
+     "title": "Grad, Curl, & Div"
+    },
+    {
+     "ids": [
+      "4.8"
+     ],
+     "bonus": false,
+     "title": "Differential Forms in 3-D"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "title": "The Fundamental Theorem",
+   "rows": [
+    {
+     "ids": [
+      "4.9"
+     ],
+     "bonus": false,
+     "title": "Integrating 2-Forms"
+    },
+    {
+     "ids": [
+      "4.10"
+     ],
+     "bonus": false,
+     "title": "Gauss's Theorem"
+    },
+    {
+     "ids": [
+      "4.11"
+     ],
+     "bonus": false,
+     "title": "Stokes' Theorem"
+    },
+    {
+     "ids": [
+      "4.12"
+     ],
+     "bonus": false,
+     "title": "Which Theorem When?"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "title": "The End (epilogue)",
+   "rows": [
+    {
+     "ids": [
+      "4.15"
+     ],
+     "bonus": true,
+     "title": "Forms & Data"
+    },
+    {
+     "ids": [
+      "4.interlude"
+     ],
+     "bonus": true,
+     "title": "Interlude"
+    },
+    {
+     "ids": [
+      "4.13"
+     ],
+     "bonus": true,
+     "title": "Forms & Fluids"
+    },
+    {
+     "ids": [
+      "4.14"
+     ],
+     "bonus": true,
+     "title": "Forms & Electromagnetics"
+    },
+    {
+     "ids": [
+      "4.16"
+     ],
+     "bonus": true,
+     "title": "Differential Forms in n-D"
+    },
+    {
+     "ids": [
+      "4.17"
+     ],
+     "bonus": true,
+     "title": "Calculus Redux"
+    },
+    {
+     "ids": [
+      "4.18"
+     ],
+     "bonus": true,
+     "title": "Stokes' Theorem Redux"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "office-hours",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "Office hours",
+   "src": "canvas",
+   "page": "office-hours"
+  },
+  {
+   "id": "faqs",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "FAQs",
+   "src": "canvas",
+   "page": "faqs"
+  },
+  {
+   "id": "festival-of-linear-algebra-memes",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "Festival of Linear Algebra Memes",
+   "src": "canvas",
+   "page": "festival-of-linear-algebra-memes"
+  },
+  {
+   "id": "festival-of-differential-memes",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "Festival of Differential Memes",
+   "src": "canvas",
+   "page": "festival-of-differential-memes"
+  },
+  {
+   "id": "festival-of-integral-memes",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "Festival of Integral Memes",
+   "src": "canvas",
+   "page": "festival-of-integral-memes"
+  },
+  {
+   "id": "festival-of-form-and-field-memes",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "Festival of Form and Field Memes",
+   "src": "canvas",
+   "page": "festival-of-form-and-field-memes"
+  },
+  {
+   "id": "regrade-requests",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "Regrade Requests",
+   "src": "canvas",
+   "page": "regrade-requests"
+  },
+  {
+   "id": "participation-form",
+   "src": "canvas",
+   "kind": "file",
+   "group": "admin",
+   "weeks": [],
+   "title": "Class participation form",
+   "file": "files/canvas/course-info/participation-form.pdf",
+   "size": 46734,
+   "pages": 1
+  },
+  {
+   "id": "slides-week-01",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    1
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week0.pdf",
+   "file": "files/canvas/week-01/W01-canvas-lecture-slides.pdf",
+   "size": 302766,
+   "pages": 24
+  },
+  {
+   "id": "slides-week-02",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    2
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week1.pdf",
+   "file": "files/canvas/week-02/W02-canvas-lecture-slides.pdf",
+   "size": 286491,
+   "pages": 32
+  },
+  {
+   "id": "slides-week-03",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    3
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week2.pdf",
+   "file": "files/canvas/week-03/W03-canvas-lecture-slides.pdf",
+   "size": 213397,
+   "pages": 14
+  },
+  {
+   "id": "slides-week-04",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    4
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week3.pdf",
+   "file": "files/canvas/week-04/W04-canvas-lecture-slides.pdf",
+   "size": 132170,
+   "pages": 26
+  },
+  {
+   "id": "slides-week-05",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    5
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week4.pdf",
+   "file": "files/canvas/week-05/W05-canvas-lecture-slides.pdf",
+   "size": 860599,
+   "pages": 10
+  },
+  {
+   "id": "slides-week-06",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    6
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week5.pdf",
+   "file": "files/canvas/week-06/W06-canvas-lecture-slides.pdf",
+   "size": 158784,
+   "pages": 14
+  },
+  {
+   "id": "slides-week-07",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    7
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week6.pdf",
+   "file": "files/canvas/week-07/W07-canvas-lecture-slides.pdf",
+   "size": 184016,
+   "pages": 13
+  },
+  {
+   "id": "slides-week-08",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    8
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week7.pdf",
+   "file": "files/canvas/week-08/W08-canvas-lecture-slides.pdf",
+   "size": 148827,
+   "pages": 15
+  },
+  {
+   "id": "slides-week-09",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    9
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week8.pdf",
+   "file": "files/canvas/week-09/W09-canvas-lecture-slides.pdf",
+   "size": 413479,
+   "pages": 17
+  },
+  {
+   "id": "slides-week-10",
+   "src": "canvas",
+   "kind": "slides",
+   "group": "class",
+   "weeks": [
+    10
+   ],
+   "title": "Dr. Cooper's lecture slides",
+   "note": "on Canvas as 114week9.pdf",
+   "file": "files/canvas/week-10/W10-canvas-lecture-slides.pdf",
+   "size": 371211,
+   "pages": 16
+  },
+  {
+   "id": "week-01-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    1
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-01-outline-learning-objectives"
+  },
+  {
+   "id": "video-1-1",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.1"
+   ],
+   "title": "Lines & Planes",
+   "url": "https://www.youtube.com/watch?v=owMT-d4RRpw&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-1",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.1"
+   ],
+   "title": "Watching guide 1.1",
+   "src": "canvas",
+   "page": "watching-guide-1-1"
+  },
+  {
+   "id": "video-1-2",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.2"
+   ],
+   "title": "Curves & Surfaces",
+   "url": "https://www.youtube.com/watch?v=0_RKdTyKwyU&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-2",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.2"
+   ],
+   "title": "Watching guide 1.2",
+   "src": "canvas",
+   "page": "watching-guide-1-2"
+  },
+  {
+   "id": "video-1-3",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.3"
+   ],
+   "title": "Coordinates",
+   "url": "https://www.youtube.com/watch?v=K3L54DqJ8Hw&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-3",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.3"
+   ],
+   "title": "Watching guide 1.3",
+   "src": "canvas",
+   "page": "watching-guide-1-3"
+  },
+  {
+   "id": "video-1-4",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.4"
+   ],
+   "title": "Vectors",
+   "url": "https://www.youtube.com/watch?v=VdJiJS3_KKY&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-4",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.4"
+   ],
+   "title": "Watching guide 1.4",
+   "src": "canvas",
+   "page": "watching-guide-1-4"
+  },
+  {
+   "id": "week-1-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    1
+   ],
+   "title": "Week 1 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733568",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-1-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    1
+   ],
+   "title": "Week 1 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706598",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "practice-quiz-2023",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "quiz",
+   "weeks": [
+    1
+   ],
+   "title": "Practice quiz (2023)",
+   "file": "files/canvas/week-01/W01-canvas-practice-quiz-2023.pdf",
+   "size": 173352,
+   "pages": 2
+  },
+  {
+   "id": "week-02-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    2
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-02-outline-learning-objectives"
+  },
+  {
+   "id": "video-1-5",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.5"
+   ],
+   "title": "The Dot Product",
+   "url": "https://www.youtube.com/watch?v=KiOa6NnVthY&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-5",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.5"
+   ],
+   "title": "Watching guide 1.5",
+   "src": "canvas",
+   "page": "watching-guide-1-5"
+  },
+  {
+   "id": "video-1-6",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.6"
+   ],
+   "title": "The Cross Product",
+   "url": "https://www.youtube.com/watch?v=g2UTmsKR6fg&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-6",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.6"
+   ],
+   "title": "Watching guide 1.6",
+   "src": "canvas",
+   "page": "watching-guide-1-6"
+  },
+  {
+   "id": "video-1-7",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.7"
+   ],
+   "title": "Intro to Vector Calculus",
+   "url": "https://www.youtube.com/watch?v=sbRX3untbNw&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-7",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.7"
+   ],
+   "title": "Watching guide 1.7",
+   "src": "canvas",
+   "page": "watching-guide-1-7"
+  },
+  {
+   "id": "video-1-8",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.8"
+   ],
+   "title": "Vector Calculus & Motion",
+   "url": "https://www.youtube.com/watch?v=rq4kxVFnOUA&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-8",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.8"
+   ],
+   "title": "Watching guide 1.8",
+   "src": "canvas",
+   "page": "watching-guide-1-8"
+  },
+  {
+   "id": "video-1-interlude",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.interlude"
+   ],
+   "title": "Interlude",
+   "url": "https://www.youtube.com/watch?v=16s9yx8kvOE&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "week-2-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    2
+   ],
+   "title": "Week 2 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733567",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-2-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    2
+   ],
+   "title": "Week 2 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706593",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-2-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    2
+   ],
+   "title": "Week 2 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706607",
+   "note": "45 questions, needs Penn login"
+  },
+  {
+   "id": "week-02-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    2
+   ],
+   "title": "Week 2 study guide",
+   "src": "canvas",
+   "page": "week-02-study-guide"
+  },
+  {
+   "id": "quiz-2-solutions",
+   "src": "canvas",
+   "kind": "solutions",
+   "group": "quiz",
+   "weeks": [
+    2
+   ],
+   "title": "Quiz 2 solutions",
+   "file": "files/canvas/week-02/W02-canvas-quiz-2-solutions.pdf",
+   "size": 274940,
+   "pages": 6
+  },
+  {
+   "id": "week-03-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    3
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-03-outline-learning-objectives"
+  },
+  {
+   "id": "video-1-9",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.9"
+   ],
+   "title": "Matrices",
+   "url": "https://www.youtube.com/watch?v=L87I88jF3jM&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-9",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.9"
+   ],
+   "title": "Watching guide 1.9",
+   "src": "canvas",
+   "page": "watching-guide-1-9"
+  },
+  {
+   "id": "video-1-10",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.10"
+   ],
+   "title": "Matrix Algebra",
+   "url": "https://www.youtube.com/watch?v=lr8yWlVMyWk&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-10",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.10"
+   ],
+   "title": "Watching guide 1.10",
+   "src": "canvas",
+   "page": "watching-guide-1-10"
+  },
+  {
+   "id": "video-1-11",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.11"
+   ],
+   "title": "Matrices & Equations",
+   "url": "https://www.youtube.com/watch?v=Pcbrqi4VVWw&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-11",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.11"
+   ],
+   "title": "Watching guide 1.11",
+   "src": "canvas",
+   "page": "watching-guide-1-11"
+  },
+  {
+   "id": "video-1-12",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.12"
+   ],
+   "title": "Row Reduction",
+   "url": "https://www.youtube.com/watch?v=axSR_SMzRy8&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-12",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.12"
+   ],
+   "title": "Watching guide 1.12",
+   "src": "canvas",
+   "page": "watching-guide-1-12"
+  },
+  {
+   "id": "video-1-13",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.13"
+   ],
+   "title": "Inverse Matrices",
+   "url": "https://www.youtube.com/watch?v=isb2G-xa17U&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-13",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.13"
+   ],
+   "title": "Watching guide 1.13",
+   "src": "canvas",
+   "page": "watching-guide-1-13"
+  },
+  {
+   "id": "week-3-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    3
+   ],
+   "title": "Week 3 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733577",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-3-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    3
+   ],
+   "title": "Week 3 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706600",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-3-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    3
+   ],
+   "title": "Week 3 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706616",
+   "note": "39 questions, needs Penn login"
+  },
+  {
+   "id": "week-03-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    3
+   ],
+   "title": "Week 3 study guide",
+   "src": "canvas",
+   "page": "week-03-study-guide"
+  },
+  {
+   "id": "practice-quiz-3",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "quiz",
+   "weeks": [
+    3
+   ],
+   "title": "Practice Quiz 3",
+   "file": "files/canvas/week-03/W03-canvas-practice-quiz-3.pdf",
+   "size": 143375,
+   "pages": 2
+  },
+  {
+   "id": "practice-problem-slides",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "quiz",
+   "weeks": [
+    3
+   ],
+   "title": "Week 3 practice problem slides",
+   "file": "files/canvas/week-03/W03-canvas-practice-problem-slides.pdf",
+   "size": 1458400,
+   "pages": 16
+  },
+  {
+   "id": "week-04-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    4
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-04-outline-learning-objectives"
+  },
+  {
+   "id": "video-1-14",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.14"
+   ],
+   "title": "Linear Transformations",
+   "url": "https://www.youtube.com/watch?v=9rMTEw4tyEY&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-14",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.14"
+   ],
+   "title": "Watching guide 1.14",
+   "src": "canvas",
+   "page": "watching-guide-1-14"
+  },
+  {
+   "id": "video-1-15",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.15"
+   ],
+   "title": "Coordinate Changes",
+   "url": "https://www.youtube.com/watch?v=W25x5UgZ654&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-15",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.15"
+   ],
+   "title": "Watching guide 1.15",
+   "src": "canvas",
+   "page": "watching-guide-1-15"
+  },
+  {
+   "id": "video-1-16",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.16"
+   ],
+   "title": "Algebraic Determinants",
+   "url": "https://www.youtube.com/watch?v=1nWq7RBFL5g&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-16",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.16"
+   ],
+   "title": "Watching guide 1.16",
+   "src": "canvas",
+   "page": "watching-guide-1-16"
+  },
+  {
+   "id": "video-1-17",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.17"
+   ],
+   "title": "Geometric Determinants",
+   "url": "https://www.youtube.com/watch?v=8E7SzlpEFS4&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-17",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.17"
+   ],
+   "title": "Watching guide 1.17",
+   "src": "canvas",
+   "page": "watching-guide-1-17"
+  },
+  {
+   "id": "video-1-18",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.18"
+   ],
+   "title": "Computing Determinants",
+   "url": "https://www.youtube.com/watch?v=NWKizBZmnJM&list=PL8erL0pXF3JYm7VaTdKDaWc8Q3FuP8Sa7"
+  },
+  {
+   "id": "watching-guide-1-18",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.18"
+   ],
+   "title": "Watching guide 1.18",
+   "src": "canvas",
+   "page": "watching-guide-1-18"
+  },
+  {
+   "id": "week-4-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    4
+   ],
+   "title": "Week 4 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733576",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-4-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    4
+   ],
+   "title": "Week 4 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706601",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-4-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    4
+   ],
+   "title": "Week 4 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706605",
+   "note": "36 questions, needs Penn login"
+  },
+  {
+   "id": "week-04-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    4
+   ],
+   "title": "Week 4 study guide",
+   "src": "canvas",
+   "page": "week-04-study-guide"
+  },
+  {
+   "id": "quiz-4-solutions",
+   "src": "canvas",
+   "kind": "solutions",
+   "group": "quiz",
+   "weeks": [
+    4
+   ],
+   "title": "Quiz 4 solutions",
+   "file": "files/canvas/week-04/W04-canvas-quiz-4-solutions.pdf",
+   "size": 261631,
+   "pages": 4
+  },
+  {
+   "id": "week-05-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    5
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-05-outline-learning-objectives"
+  },
+  {
+   "id": "video-2-1",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.1"
+   ],
+   "title": "Multivariate Functions",
+   "url": "https://www.youtube.com/watch?v=j9RvYa9zupo&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "video-2-2",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.2"
+   ],
+   "title": "Partial Derivatives",
+   "url": "https://www.youtube.com/watch?v=3QqfUIbQpfg&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-2",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.2"
+   ],
+   "title": "Watching guide 2.2",
+   "src": "canvas",
+   "page": "watching-guide-2-2"
+  },
+  {
+   "id": "video-2-3",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.3"
+   ],
+   "title": "The Derivative",
+   "url": "https://www.youtube.com/watch?v=uguD2gi7WeM&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-3",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.3"
+   ],
+   "title": "Watching guide 2.3",
+   "src": "canvas",
+   "page": "watching-guide-2-3"
+  },
+  {
+   "id": "video-2-4",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.4"
+   ],
+   "title": "Differentiation",
+   "url": "https://www.youtube.com/watch?v=9gznda-vyqc&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-4",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.4"
+   ],
+   "title": "Watching guide 2.4",
+   "src": "canvas",
+   "page": "watching-guide-2-4"
+  },
+  {
+   "id": "week-05-a-note-on-sensitivities",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.4"
+   ],
+   "title": "A note on sensitivities",
+   "src": "canvas",
+   "page": "week-05-a-note-on-sensitivities"
+  },
+  {
+   "id": "week-5-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    5
+   ],
+   "title": "Week 5 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733570",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-5-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    5
+   ],
+   "title": "Week 5 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706614",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-5-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    5
+   ],
+   "title": "Week 5 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706618",
+   "note": "39 questions, needs Penn login"
+  },
+  {
+   "id": "week-05-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    5
+   ],
+   "title": "Week 5 study guide",
+   "src": "canvas",
+   "page": "week-05-study-guide"
+  },
+  {
+   "id": "quiz-5-solutions",
+   "src": "canvas",
+   "kind": "solutions",
+   "group": "quiz",
+   "weeks": [
+    5
+   ],
+   "title": "Quiz 5 solutions",
+   "file": "files/canvas/week-05/W05-canvas-quiz-5-solutions.pdf",
+   "size": 253603,
+   "pages": 4
+  },
+  {
+   "id": "week-06-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    6
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-06-outline-learning-objectives"
+  },
+  {
+   "id": "video-2-5",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.5"
+   ],
+   "title": "The Chain Rule",
+   "url": "https://www.youtube.com/watch?v=3WtjD3bewBk&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-5",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.5"
+   ],
+   "title": "Watching guide 2.5",
+   "src": "canvas",
+   "page": "watching-guide-2-5"
+  },
+  {
+   "id": "video-2-6",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.6"
+   ],
+   "title": "Differentiation Rules",
+   "url": "https://www.youtube.com/watch?v=KB2Q07ZSs3c&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-6",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.6"
+   ],
+   "title": "Watching guide 2.6",
+   "src": "canvas",
+   "page": "watching-guide-2-6"
+  },
+  {
+   "id": "video-2-7",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.7"
+   ],
+   "title": "The Inverse Function Theorem",
+   "url": "https://www.youtube.com/watch?v=JlrFnNYGhBc&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-7",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.7"
+   ],
+   "title": "Watching guide 2.7",
+   "src": "canvas",
+   "page": "watching-guide-2-7"
+  },
+  {
+   "id": "video-2-8",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.8"
+   ],
+   "title": "The Implicit Function Theorem",
+   "url": "https://www.youtube.com/watch?v=4G95CGz3Lng&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-8",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.8"
+   ],
+   "title": "Watching guide 2.8",
+   "src": "canvas",
+   "page": "watching-guide-2-8"
+  },
+  {
+   "id": "week-6-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    6
+   ],
+   "title": "Week 6 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733565",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-6-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    6
+   ],
+   "title": "Week 6 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706619",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-6-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    6
+   ],
+   "title": "Week 6 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706620",
+   "note": "36 questions, needs Penn login"
+  },
+  {
+   "id": "week-06-no-quiz-this-week",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    6
+   ],
+   "title": "Week 6 study guide (no quiz that week)",
+   "src": "canvas",
+   "page": "week-06-no-quiz-this-week"
+  },
+  {
+   "id": "week-07-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    7
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-07-outline-learning-objectives"
+  },
+  {
+   "id": "video-2-9",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.9"
+   ],
+   "title": "Gradients",
+   "url": "https://www.youtube.com/watch?v=p11qXh8F-EA&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-9",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.9"
+   ],
+   "title": "Watching guide 2.9",
+   "src": "canvas",
+   "page": "watching-guide-2-9"
+  },
+  {
+   "id": "video-2-10",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.10"
+   ],
+   "title": "Tangent Spaces",
+   "url": "https://www.youtube.com/watch?v=xDV2ikha320&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-10",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.10"
+   ],
+   "title": "Watching guide 2.10",
+   "src": "canvas",
+   "page": "watching-guide-2-10"
+  },
+  {
+   "id": "video-2-11",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.11"
+   ],
+   "title": "Linearization",
+   "url": "https://www.youtube.com/watch?v=Pb4VkLXTinU&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-11",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.11"
+   ],
+   "title": "Watching guide 2.11",
+   "src": "canvas",
+   "page": "watching-guide-2-11"
+  },
+  {
+   "id": "video-2-12",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.12"
+   ],
+   "title": "Taylor Series",
+   "url": "https://www.youtube.com/watch?v=2IlXD73apIM&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "video-2-13",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.13"
+   ],
+   "title": "Computing Taylor Series",
+   "url": "https://www.youtube.com/watch?v=C6abp6M9QB0&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-12-2-13",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.12",
+    "2.13"
+   ],
+   "title": "Watching guide 2.12 - 2.13",
+   "src": "canvas",
+   "page": "watching-guide-2-12-2-13"
+  },
+  {
+   "id": "week-7-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    7
+   ],
+   "title": "Week 7 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733572",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-7-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    7
+   ],
+   "title": "Week 7 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706597",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-7-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    7
+   ],
+   "title": "Week 7 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706599",
+   "note": "36 questions, needs Penn login"
+  },
+  {
+   "id": "week-07-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    7
+   ],
+   "title": "Week 7 study guide",
+   "src": "canvas",
+   "page": "week-07-study-guide"
+  },
+  {
+   "id": "quiz-7-solutions",
+   "src": "canvas",
+   "kind": "solutions",
+   "group": "quiz",
+   "weeks": [
+    7
+   ],
+   "title": "Quiz 7 solutions",
+   "file": "files/canvas/week-07/W07-canvas-quiz-7-solutions.pdf",
+   "size": 227259,
+   "pages": 4
+  },
+  {
+   "id": "week-08-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    8
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-08-outline-learning-objectives"
+  },
+  {
+   "id": "video-2-14",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.14"
+   ],
+   "title": "Optimization",
+   "url": "https://www.youtube.com/watch?v=mHQKqLhwXnU&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-14",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.14"
+   ],
+   "title": "Watching guide 2.14",
+   "src": "canvas",
+   "page": "watching-guide-2-14"
+  },
+  {
+   "id": "video-2-16",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.16"
+   ],
+   "title": "Game Theory & Nash Equilibria",
+   "url": "https://www.youtube.com/watch?v=tfhx1ooR9ck&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-16",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.16"
+   ],
+   "title": "Watching guide 2.16",
+   "src": "canvas",
+   "page": "watching-guide-2-16"
+  },
+  {
+   "id": "video-2-17",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.17"
+   ],
+   "title": "Constrained Optimization",
+   "url": "https://www.youtube.com/watch?v=CBWMHf1MfEs&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-17",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.17"
+   ],
+   "title": "Watching guide 2.17",
+   "src": "canvas",
+   "page": "watching-guide-2-17"
+  },
+  {
+   "id": "video-2-18",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.18"
+   ],
+   "title": "The Lagrange Multiplier",
+   "url": "https://www.youtube.com/watch?v=NC3ym8Ncz-w&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "video-2-19",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.19"
+   ],
+   "title": "Using the Lagrange Method",
+   "url": "https://www.youtube.com/watch?v=amEMLLw6SWI&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "watching-guide-2-18-2-19",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.18",
+    "2.19"
+   ],
+   "title": "Watching guide 2.18-2.19",
+   "src": "canvas",
+   "page": "watching-guide-2-18-2-19"
+  },
+  {
+   "id": "video-2-15",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.15"
+   ],
+   "title": "Linear Regression",
+   "url": "https://www.youtube.com/watch?v=3j3AH0LJbkQ&list=PL8erL0pXF3JZZTnqjginERYYEi1WpLE_V"
+  },
+  {
+   "id": "week-8-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    8
+   ],
+   "title": "Week 8 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733573",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-8-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    8
+   ],
+   "title": "Week 8 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706609",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-8-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    8
+   ],
+   "title": "Week 8 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706608",
+   "note": "43 questions, needs Penn login"
+  },
+  {
+   "id": "quiz-8-practice",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "quiz",
+   "weeks": [
+    8
+   ],
+   "title": "Additional Quiz 8 practice",
+   "file": "files/canvas/week-08/W08-canvas-quiz-8-practice.pdf",
+   "size": 172709,
+   "pages": 3
+  },
+  {
+   "id": "week-08-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    8
+   ],
+   "title": "Week 8 study guide",
+   "src": "canvas",
+   "page": "week-08-study-guide"
+  },
+  {
+   "id": "quiz-8-solutions",
+   "src": "canvas",
+   "kind": "solutions",
+   "group": "quiz",
+   "weeks": [
+    8
+   ],
+   "title": "Quiz 8 solutions",
+   "file": "files/canvas/week-08/W08-canvas-quiz-8-solutions.pdf",
+   "size": 314801,
+   "pages": 5
+  },
+  {
+   "id": "week-09-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    9
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-09-outline-learning-objectives"
+  },
+  {
+   "id": "video-3-1",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.1"
+   ],
+   "title": "Defining Integrals",
+   "url": "https://www.youtube.com/watch?v=QIZIbTE3uys&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "video-3-2",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.2"
+   ],
+   "title": "The Fubini Theorem",
+   "url": "https://www.youtube.com/watch?v=8A4Ly4rulTI&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-2",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.2"
+   ],
+   "title": "Watching guide 3.2",
+   "src": "canvas",
+   "page": "watching-guide-3-2"
+  },
+  {
+   "id": "video-3-3",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.3"
+   ],
+   "title": "Double Integrals",
+   "url": "https://www.youtube.com/watch?v=dhGQTus7ETU&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-3",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.3"
+   ],
+   "title": "Watching guide 3.3",
+   "src": "canvas",
+   "page": "watching-guide-3-3"
+  },
+  {
+   "id": "video-3-4",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.4"
+   ],
+   "title": "Triple Integrals",
+   "url": "https://www.youtube.com/watch?v=_KYPKF_0lH4&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-4",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.4"
+   ],
+   "title": "Watching guide 3.4",
+   "src": "canvas",
+   "page": "watching-guide-3-4"
+  },
+  {
+   "id": "video-3-5",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.5"
+   ],
+   "title": "Averages",
+   "url": "https://www.youtube.com/watch?v=pgGtzRXmhTw&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "week-09-why-an-average-is-an-integral",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.5"
+   ],
+   "title": "Why an average is an integral",
+   "src": "canvas",
+   "page": "week-09-why-an-average-is-an-integral"
+  },
+  {
+   "id": "week-9-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    9
+   ],
+   "title": "Week 9 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733571",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-9-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    9
+   ],
+   "title": "Week 9 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706612",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-9-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    9
+   ],
+   "title": "Week 9 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706613",
+   "note": "35 questions, needs Penn login"
+  },
+  {
+   "id": "quiz-9-practice",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "quiz",
+   "weeks": [
+    9
+   ],
+   "title": "Additional Quiz 9 practice",
+   "file": "files/canvas/week-09/W09-canvas-quiz-9-practice.pdf",
+   "size": 116677,
+   "pages": 3
+  },
+  {
+   "id": "week-09-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    9
+   ],
+   "title": "Week 9 study guide",
+   "src": "canvas",
+   "page": "week-09-study-guide"
+  },
+  {
+   "id": "quiz-9-solutions",
+   "src": "canvas",
+   "kind": "solutions",
+   "group": "quiz",
+   "weeks": [
+    9
+   ],
+   "title": "Quiz 9 solutions",
+   "file": "files/canvas/week-09/W09-canvas-quiz-9-solutions.pdf",
+   "size": 333519,
+   "pages": 5
+  },
+  {
+   "id": "week-10-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    10
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-10-outline-learning-objectives"
+  },
+  {
+   "id": "video-3-6",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.6"
+   ],
+   "title": "Centroids & Centers",
+   "url": "https://www.youtube.com/watch?v=chSvDYtrq9g&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-6",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.6"
+   ],
+   "title": "Watching guide 3.6",
+   "src": "canvas",
+   "page": "watching-guide-3-6"
+  },
+  {
+   "id": "week-10-why-center-of-mass-is-an-average",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.6"
+   ],
+   "title": "Why center of mass is an average",
+   "src": "canvas",
+   "page": "week-10-why-center-of-mass-is-an-average"
+  },
+  {
+   "id": "video-3-7",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.7"
+   ],
+   "title": "Moments of Inertia",
+   "url": "https://www.youtube.com/watch?v=547isZJmsa4&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-7",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.7"
+   ],
+   "title": "Watching guide 3.7",
+   "src": "canvas",
+   "page": "watching-guide-3-7"
+  },
+  {
+   "id": "video-3-10",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.10"
+   ],
+   "title": "Probability & Integration",
+   "url": "https://www.youtube.com/watch?v=zsiC68qaiVg&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "week-10-probability",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.10"
+   ],
+   "title": "Probability?!",
+   "src": "canvas",
+   "page": "week-10-probability"
+  },
+  {
+   "id": "video-3-11",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.11"
+   ],
+   "title": "Multiple Random Variables",
+   "url": "https://www.youtube.com/watch?v=GocX3Z5WtM0&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-11",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.11"
+   ],
+   "title": "Watching guide 3.11",
+   "src": "canvas",
+   "page": "watching-guide-3-11"
+  },
+  {
+   "id": "video-3-8",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.8"
+   ],
+   "title": "The Inertia Matrix",
+   "url": "https://www.youtube.com/watch?v=ehOzMzUpDBU&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "video-3-9",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.9"
+   ],
+   "title": "Solid Body Mechanics",
+   "url": "https://www.youtube.com/watch?v=F-wIoS9SjQ4&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "video-3-12",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.12"
+   ],
+   "title": "Covariance Matrices",
+   "url": "https://www.youtube.com/watch?v=hFegDpDh94s&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "week-10-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    10
+   ],
+   "title": "Week 10 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733569",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-10-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    10
+   ],
+   "title": "Week 10 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706622",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-10-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    10
+   ],
+   "title": "Week 10 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706602",
+   "note": "24 questions, needs Penn login"
+  },
+  {
+   "id": "quiz-10-practice",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "quiz",
+   "weeks": [
+    10
+   ],
+   "title": "Additional Quiz 10 practice",
+   "file": "files/canvas/week-10/W10-canvas-quiz-10-practice.pdf",
+   "size": 121112,
+   "pages": 3
+  },
+  {
+   "id": "week-10-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    10
+   ],
+   "title": "Week 10 study guide",
+   "src": "canvas",
+   "page": "week-10-study-guide"
+  },
+  {
+   "id": "week-11-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    11
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-11-outline-learning-objectives"
+  },
+  {
+   "id": "video-3-13",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.13"
+   ],
+   "title": "Cylindrical Coordinates",
+   "url": "https://www.youtube.com/watch?v=YIi7muLgI9U&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-13",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.13"
+   ],
+   "title": "Watching guide 3.13",
+   "src": "canvas",
+   "page": "watching-guide-3-13"
+  },
+  {
+   "id": "video-3-14",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.14"
+   ],
+   "title": "Spherical Coordinates",
+   "url": "https://www.youtube.com/watch?v=B5a7ekgFpLI&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-14",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.14"
+   ],
+   "title": "Watching guide 3.14",
+   "src": "canvas",
+   "page": "watching-guide-3-14"
+  },
+  {
+   "id": "video-3-15",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.15"
+   ],
+   "title": "Changes of Variables",
+   "url": "https://www.youtube.com/watch?v=LHLQHK8EnpI&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-15",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.15"
+   ],
+   "title": "Watching guide 3.15",
+   "src": "canvas",
+   "page": "watching-guide-3-15"
+  },
+  {
+   "id": "video-3-16",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.16"
+   ],
+   "title": "Choosing Coordinates",
+   "url": "https://www.youtube.com/watch?v=b4P_IQlmGAg&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-16",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.16"
+   ],
+   "title": "Watching guide 3.16",
+   "src": "canvas",
+   "page": "watching-guide-3-16"
+  },
+  {
+   "id": "video-3-17",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.17"
+   ],
+   "title": "Surface Integrals",
+   "url": "https://www.youtube.com/watch?v=oHUsjoN5xBo&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "watching-guide-3-17",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.17"
+   ],
+   "title": "Watching guide 3.17",
+   "src": "canvas",
+   "page": "watching-guide-3-17"
+  },
+  {
+   "id": "video-3-18",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.18"
+   ],
+   "title": "Gaussians Redux",
+   "url": "https://www.youtube.com/watch?v=hoQJlnTfxRk&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "video-3-19",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.19"
+   ],
+   "title": "Data & Dimension",
+   "url": "https://www.youtube.com/watch?v=IeWul5VyUSk&list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD"
+  },
+  {
+   "id": "week-11-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    11
+   ],
+   "title": "Week 11 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733574",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-11-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    11
+   ],
+   "title": "Week 11 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706621",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-11-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    11
+   ],
+   "title": "Week 11 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706603",
+   "note": "52 questions, needs Penn login"
+  },
+  {
+   "id": "week-11-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    11
+   ],
+   "title": "Week 11 study guide",
+   "src": "canvas",
+   "page": "week-11-study-guide"
+  },
+  {
+   "id": "week-12-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    12
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-12-outline-learning-objectives"
+  },
+  {
+   "id": "video-4-1",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.1"
+   ],
+   "title": "Fields",
+   "url": "https://www.youtube.com/watch?v=GmPN18JDtEI&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-1",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.1"
+   ],
+   "title": "Watching guide 4.1",
+   "src": "canvas",
+   "page": "watching-guide-4-1"
+  },
+  {
+   "id": "video-4-2",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.2"
+   ],
+   "title": "Path Integrals",
+   "url": "https://www.youtube.com/watch?v=8333W0vsqBc&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-2",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.2"
+   ],
+   "title": "Watching guide 4.2",
+   "src": "canvas",
+   "page": "watching-guide-4-2"
+  },
+  {
+   "id": "video-4-3",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.3"
+   ],
+   "title": "Integrating 1-Forms",
+   "url": "https://www.youtube.com/watch?v=0CR7Wb8fuVs&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-3",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.3"
+   ],
+   "title": "Watching guide 4.3",
+   "src": "canvas",
+   "page": "watching-guide-4-3"
+  },
+  {
+   "id": "video-4-4",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.4"
+   ],
+   "title": "Independence of Path",
+   "url": "https://www.youtube.com/watch?v=Wgd8RA-pagQ&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-4",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.4"
+   ],
+   "title": "Watching guide 4.4",
+   "src": "canvas",
+   "page": "watching-guide-4-4"
+  },
+  {
+   "id": "video-4-5",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.5"
+   ],
+   "title": "Work, Circulation, & Flux",
+   "url": "https://www.youtube.com/watch?v=dCQhynC0ogg&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-5",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.5"
+   ],
+   "title": "Watching guide 4.5",
+   "src": "canvas",
+   "page": "watching-guide-4-5"
+  },
+  {
+   "id": "week-12-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    12
+   ],
+   "title": "Week 12 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733575",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-12-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    12
+   ],
+   "title": "Week 12 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706595",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-12-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    12
+   ],
+   "title": "Week 12 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706592",
+   "note": "50 questions, needs Penn login"
+  },
+  {
+   "id": "week-12-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    12
+   ],
+   "title": "Week 12 study guide",
+   "src": "canvas",
+   "page": "week-12-study-guide"
+  },
+  {
+   "id": "week-13-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    13
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-13-outline-learning-objectives"
+  },
+  {
+   "id": "video-4-6",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.6"
+   ],
+   "title": "Green's Theorem",
+   "url": "https://www.youtube.com/watch?v=AUriw3-RoBo&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-6",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.6"
+   ],
+   "title": "Watching guide 4.6",
+   "src": "canvas",
+   "page": "watching-guide-4-6"
+  },
+  {
+   "id": "video-4-7",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.7"
+   ],
+   "title": "Grad, Curl, & Div",
+   "url": "https://www.youtube.com/watch?v=JcRNcmy1r78&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-7",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.7"
+   ],
+   "title": "Watching guide 4.7",
+   "src": "canvas",
+   "page": "watching-guide-4-7"
+  },
+  {
+   "id": "video-4-8",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.8"
+   ],
+   "title": "Differential Forms in 3-D",
+   "url": "https://www.youtube.com/watch?v=qSYthbmBt8I&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-8",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.8"
+   ],
+   "title": "Watching guide 4.8",
+   "src": "canvas",
+   "page": "watching-guide-4-8"
+  },
+  {
+   "id": "week-13-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    13
+   ],
+   "title": "Week 13 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733566",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-13-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    13
+   ],
+   "title": "Week 13 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706610",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-13-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    13
+   ],
+   "title": "Week 13 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706611",
+   "note": "48 questions, needs Penn login"
+  },
+  {
+   "id": "week-13-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    13
+   ],
+   "title": "Week 13 study guide",
+   "src": "canvas",
+   "page": "week-13-study-guide"
+  },
+  {
+   "id": "week-14-outline-learning-objectives",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    14
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "week-14-outline-learning-objectives"
+  },
+  {
+   "id": "video-4-9",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.9"
+   ],
+   "title": "Integrating 2-Forms",
+   "url": "https://www.youtube.com/watch?v=EMqDsRC_VYM&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-9",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.9"
+   ],
+   "title": "Watching guide 4.9",
+   "src": "canvas",
+   "page": "watching-guide-4-9"
+  },
+  {
+   "id": "week-14-the-four-ways-to-compute-a-flux-integral",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.9"
+   ],
+   "title": "The four ways to compute a flux integral",
+   "src": "canvas",
+   "page": "week-14-the-four-ways-to-compute-a-flux-integral"
+  },
+  {
+   "id": "video-4-10",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.10"
+   ],
+   "title": "Gauss's Theorem",
+   "url": "https://www.youtube.com/watch?v=t1KWju3jJVo&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-10",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.10"
+   ],
+   "title": "Watching guide 4.10",
+   "src": "canvas",
+   "page": "watching-guide-4-10"
+  },
+  {
+   "id": "video-4-11",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.11"
+   ],
+   "title": "Stokes' Theorem",
+   "url": "https://www.youtube.com/watch?v=ypFo3YPtWBg&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "watching-guide-4-11",
+   "kind": "guide",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.11"
+   ],
+   "title": "Watching guide 4.11",
+   "src": "canvas",
+   "page": "watching-guide-4-11"
+  },
+  {
+   "id": "video-4-12",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.12"
+   ],
+   "title": "Which Theorem When?",
+   "url": "https://www.youtube.com/watch?v=1QKY6hf3ZKY&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "week-14-prepquiz-first-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    14
+   ],
+   "title": "Week 14 PrepQuiz - first pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3733578",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-14-prepquiz-second-pass",
+   "src": "canvas",
+   "kind": "prepquiz",
+   "group": "quiz",
+   "weeks": [
+    14
+   ],
+   "title": "Week 14 PrepQuiz - second pass",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706596",
+   "note": "10 questions, needs Penn login"
+  },
+  {
+   "id": "week-14-practice-problems",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    14
+   ],
+   "title": "Week 14 practice problem bank",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706604",
+   "note": "21 questions, needs Penn login"
+  },
+  {
+   "id": "week-14-additional-quiz-practice",
+   "src": "canvas",
+   "kind": "bank",
+   "group": "quiz",
+   "weeks": [
+    14
+   ],
+   "title": "Week 14 additional Quiz practice",
+   "url": "https://canvas.upenn.edu/courses/1933699/quizzes/3706606",
+   "note": "48 questions, needs Penn login"
+  },
+  {
+   "id": "week-14-study-guide",
+   "kind": "study",
+   "group": "quiz",
+   "weeks": [
+    14
+   ],
+   "title": "Week 14 study guide",
+   "src": "canvas",
+   "page": "week-14-study-guide"
+  },
+  {
+   "id": "outline-learning-objectives-the-end",
+   "kind": "outline",
+   "group": "outline",
+   "weeks": [
+    15
+   ],
+   "title": "Topics & learning objectives",
+   "src": "canvas",
+   "page": "outline-learning-objectives-the-end"
+  },
+  {
+   "id": "video-4-15",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    15
+   ],
+   "ch": [
+    "4.15"
+   ],
+   "title": "Forms & Data",
+   "url": "https://www.youtube.com/watch?v=nKokv6UKCto&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "video-4-interlude",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    15
+   ],
+   "ch": [
+    "4.interlude"
+   ],
+   "title": "Interlude",
+   "url": "https://www.youtube.com/watch?v=wqgeeQDtshg&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "video-4-13",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    15
+   ],
+   "ch": [
+    "4.13"
+   ],
+   "title": "Forms & Fluids",
+   "url": "https://www.youtube.com/watch?v=iZUN8E46pho&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "video-4-14",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    15
+   ],
+   "ch": [
+    "4.14"
+   ],
+   "title": "Forms & Electromagnetics",
+   "url": "https://www.youtube.com/watch?v=_wZWXc9ZB1c&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "video-4-16",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    15
+   ],
+   "ch": [
+    "4.16"
+   ],
+   "title": "Differential Forms in n-D",
+   "url": "https://www.youtube.com/watch?v=lnptijikcQ4&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "video-4-17",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    15
+   ],
+   "ch": [
+    "4.17"
+   ],
+   "title": "Calculus Redux",
+   "url": "https://www.youtube.com/watch?v=zWhKoHeqYMo&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "video-4-18",
+   "src": "canvas",
+   "kind": "video",
+   "group": "chapter",
+   "weeks": [
+    15
+   ],
+   "ch": [
+    "4.18"
+   ],
+   "title": "Stokes' Theorem Redux",
+   "url": "https://www.youtube.com/watch?v=776plNXzwsE&list=PL8erL0pXF3JYCn8Xukv0DqVIXtXJbOqdo"
+  },
+  {
+   "id": "calcstar-blue-custom-gpt-tutor",
+   "kind": "page",
+   "group": "resource",
+   "weeks": [],
+   "title": "CALCSTAR⭐BLUE🔵 -- custom GPT tutor",
+   "src": "canvas",
+   "page": "calcstar-blue-custom-gpt-tutor"
+  },
+  {
+   "id": "link-prof-gs-calc-blue-guide",
+   "src": "canvas",
+   "kind": "link",
+   "group": "resource",
+   "weeks": [],
+   "title": "prof-g's Calc BLUE Guide",
+   "url": "https://www.amazon.com/Calculus-Blue-Guide-Robert-Ghrist/dp/1944655077/"
+  },
+  {
+   "id": "math-1400-review-resources",
+   "kind": "page",
+   "group": "resource",
+   "weeks": [],
+   "title": "MATH 1400 review resources",
+   "src": "canvas",
+   "page": "math-1400-review-resources"
+  },
+  {
+   "id": "link-kats-amazing-notes",
+   "src": "canvas",
+   "kind": "link",
+   "group": "resource",
+   "weeks": [],
+   "title": "Kat's Amazing Notes",
+   "url": "https://drive.google.com/drive/folders/1LxJaL01gh_qisg4LvxQRwhUKa4CA9EI_"
+  },
+  {
+   "id": "link-daphnes-super-slides",
+   "src": "canvas",
+   "kind": "link",
+   "group": "resource",
+   "weeks": [],
+   "title": "Daphne's super slides",
+   "url": "https://drive.google.com/drive/folders/1oWfoDtcVBB8227o8IT2Q0qkGkqA8sYXX"
+  },
+  {
+   "id": "link-annas-awesome-notes",
+   "src": "canvas",
+   "kind": "link",
+   "group": "resource",
+   "weeks": [],
+   "title": "Anna's awesome notes",
+   "url": "https://drive.google.com/drive/folders/1l5y76IId-XQcONhs0ykeuyZEWkUGrfdy?usp=sharing"
+  },
+  {
+   "id": "week-1-practice-sheet",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "quiz",
+   "weeks": [
+    1
+   ],
+   "title": "Week 1 practice sheet",
+   "note": "from the Files tab",
+   "file": "files/canvas/week-01/W01-canvas-practice-sheet.pdf",
+   "size": 104225,
+   "pages": 2
+  },
+  {
+   "id": "worksheet-week-2",
+   "src": "canvas",
+   "kind": "worked",
+   "group": "quiz",
+   "weeks": [
+    2
+   ],
+   "title": "Week 2 worksheet, worked solutions",
+   "note": "handwritten, from the Files tab",
+   "file": "files/canvas/week-02/W02-canvas-worksheet-worked.pdf",
+   "size": 8134449,
+   "pages": 3
+  },
+  {
+   "id": "worksheet-week-5",
+   "src": "canvas",
+   "kind": "worked",
+   "group": "quiz",
+   "weeks": [
+    5
+   ],
+   "title": "Week 5 worksheet, worked solutions",
+   "note": "handwritten, from the Files tab",
+   "file": "files/canvas/week-05/W05-canvas-worksheet-worked.pdf",
+   "size": 1944374,
+   "pages": 5
+  },
+  {
+   "id": "worksheet-week-6",
+   "src": "canvas",
+   "kind": "worked",
+   "group": "quiz",
+   "weeks": [
+    6
+   ],
+   "title": "Week 6 worksheet, worked solutions",
+   "note": "handwritten, from the Files tab",
+   "file": "files/canvas/week-06/W06-canvas-worksheet-worked.pdf",
+   "size": 4754012,
+   "pages": 6
+  },
+  {
+   "id": "math-114-final-review",
+   "src": "canvas",
+   "kind": "practice",
+   "group": "final",
+   "weeks": [],
+   "title": "MATH 114 final exam review packet",
+   "note": "Spring 2021, when MATH 1410 was numbered MATH 114",
+   "file": "files/canvas/final-review/canvas-math-114-final-review-spring-2021.pdf",
+   "size": 144558,
+   "pages": 6
+  },
+  {
+   "id": "figure-oriented-region-version-1",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Oriented region, version 1",
+   "file": "files/canvas/figures/oriented-region-version-1.png",
+   "size": 16135
+  },
+  {
+   "id": "figure-oriented-region-version-2",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Oriented region, version 2",
+   "file": "files/canvas/figures/oriented-region-version-2.png",
+   "size": 19018
+  },
+  {
+   "id": "figure-saddle-surface-with-normals-version-1",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Saddle surface with normals, version 1",
+   "file": "files/canvas/figures/saddle-surface-with-normals-version-1.png",
+   "size": 119621
+  },
+  {
+   "id": "figure-saddle-surface-with-normals-version-2",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Saddle surface with normals, version 2",
+   "file": "files/canvas/figures/saddle-surface-with-normals-version-2.png",
+   "size": 207384
+  },
+  {
+   "id": "figure-saddle-surface-with-normals-version-3",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Saddle surface with normals, version 3",
+   "file": "files/canvas/figures/saddle-surface-with-normals-version-3.png",
+   "size": 118242
+  },
+  {
+   "id": "figure-three-planar-vectors-u-v-w",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Three planar vectors u, v, w",
+   "file": "files/canvas/figures/three-planar-vectors-u-v-w.png",
+   "size": 13483
+  },
+  {
+   "id": "figure-vector-field-with-a-closed-path",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field with a closed path",
+   "file": "files/canvas/figures/vector-field-with-a-closed-path.png",
+   "size": 452835
+  },
+  {
+   "id": "figure-vector-field-version-2",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field, version 2",
+   "file": "files/canvas/figures/vector-field-version-2.png",
+   "size": 482206
+  },
+  {
+   "id": "figure-vector-field-version-3",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field, version 3",
+   "file": "files/canvas/figures/vector-field-version-3.png",
+   "size": 512946
+  },
+  {
+   "id": "figure-spherical-cap-and-cone-radius-2",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Spherical cap and cone, radius 2",
+   "file": "files/canvas/figures/spherical-cap-and-cone-radius-2.png",
+   "size": 35079
+  },
+  {
+   "id": "figure-six-vector-fields-to-match",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Six vector fields to match",
+   "file": "files/canvas/figures/six-vector-fields-to-match.png",
+   "size": 773735
+  },
+  {
+   "id": "figure-region-between-sine-and-cosine",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Region between sine and cosine",
+   "file": "files/canvas/figures/region-between-sine-and-cosine.png",
+   "size": 52353
+  },
+  {
+   "id": "figure-cylindrical-shell",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Cylindrical shell",
+   "file": "files/canvas/figures/cylindrical-shell.png",
+   "size": 35606
+  },
+  {
+   "id": "figure-vector-field-figure-131",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field figure 131",
+   "file": "files/canvas/figures/vector-field-figure-131.jpg",
+   "size": 56601
+  },
+  {
+   "id": "figure-vector-field-figure-272",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field figure 272",
+   "file": "files/canvas/figures/vector-field-figure-272.jpg",
+   "size": 58815
+  },
+  {
+   "id": "figure-vector-field-figure-536",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field figure 536",
+   "file": "files/canvas/figures/vector-field-figure-536.jpg",
+   "size": 61806
+  },
+  {
+   "id": "figure-vector-field-figure-624",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field figure 624",
+   "file": "files/canvas/figures/vector-field-figure-624.jpg",
+   "size": 59566
+  },
+  {
+   "id": "figure-vector-field-figure-760",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Vector field figure 760",
+   "file": "files/canvas/figures/vector-field-figure-760.jpg",
+   "size": 58639
+  },
+  {
+   "id": "figure-course-image-level-sets",
+   "src": "canvas",
+   "kind": "image",
+   "group": "figure",
+   "weeks": [],
+   "title": "Course image: level sets",
+   "file": "files/canvas/figures/course-image-level-sets.jpg",
+   "size": 2314868
+  },
+  {
+   "id": "syllabus",
+   "src": "canvas",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "Syllabus",
+   "page": "syllabus"
+  },
+  {
+   "id": "october-reflection-exercise",
+   "src": "canvas",
+   "kind": "page",
+   "group": "admin",
+   "weeks": [],
+   "title": "October reflection exercise",
+   "page": "october-reflection-exercise"
+  },
+  {
+   "id": "notebook-4-3",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.3"
+   ],
+   "title": "Integrating 1-Forms",
+   "file": "files/kat/notebook/vol-4/W12-kat-notebook-vol4-ch03-integrating-1-forms.pdf",
+   "size": 4442559,
+   "pages": 4
+  },
+  {
+   "id": "notebook-3-6",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.6"
+   ],
+   "title": "Centroids & Centers",
+   "file": "files/kat/notebook/vol-3/W10-kat-notebook-vol3-ch06-centroids-centers.pdf",
+   "size": 3231458,
+   "pages": 3
+  },
+  {
+   "id": "notebook-1-1",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.1"
+   ],
+   "title": "Lines & Planes",
+   "file": "files/kat/notebook/vol-1/W01-kat-notebook-vol1-ch01-lines-planes.pdf",
+   "size": 1320819,
+   "pages": 2
+  },
+  {
+   "id": "notebook-1-14",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.14"
+   ],
+   "title": "Linear Transformations",
+   "file": "files/kat/notebook/vol-1/W04-kat-notebook-vol1-ch14-linear-transformations.pdf",
+   "size": 3740103,
+   "pages": 5
+  },
+  {
+   "id": "notebook-2-7",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.7"
+   ],
+   "title": "The Inverse Function Theorem",
+   "file": "files/kat/notebook/vol-2/W06-kat-notebook-vol2-ch07-the-inverse-function-theorem.pdf",
+   "size": 3014940,
+   "pages": 4
+  },
+  {
+   "id": "notebook-1-2",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.2"
+   ],
+   "title": "Curves & Surfaces",
+   "file": "files/kat/notebook/vol-1/W01-kat-notebook-vol1-ch02-curves-surfaces.pdf",
+   "size": 1762193,
+   "pages": 3
+  },
+  {
+   "id": "notebook-4-11",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.11"
+   ],
+   "title": "Stokes' Theorem",
+   "file": "files/kat/notebook/vol-4/W14-kat-notebook-vol4-ch11-stokes-theorem.pdf",
+   "size": 3881252,
+   "pages": 3
+  },
+  {
+   "id": "notebook-1-15",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.15"
+   ],
+   "title": "Coordinate Changes",
+   "file": "files/kat/notebook/vol-1/W04-kat-notebook-vol1-ch15-coordinate-changes.pdf",
+   "size": 2678418,
+   "pages": 3
+  },
+  {
+   "id": "notebook-2-1-2-2",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.1",
+    "2.2"
+   ],
+   "title": "Multivariate Functions / Partial Derivatives",
+   "file": "files/kat/notebook/vol-2/W05-kat-notebook-vol2-ch01-02-multivariate-functions.pdf",
+   "size": 2913142,
+   "pages": 3
+  },
+  {
+   "id": "notebook-1-17",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.17"
+   ],
+   "title": "Geometric Determinants",
+   "file": "files/kat/notebook/vol-1/W04-kat-notebook-vol1-ch17-geometric-determinants.pdf",
+   "size": 3293428,
+   "pages": 3
+  },
+  {
+   "id": "notebook-3-16",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.16"
+   ],
+   "title": "Choosing Coordinates",
+   "file": "files/kat/notebook/vol-3/W11-kat-notebook-vol3-ch16-choosing-coordinates.pdf",
+   "size": 3742344,
+   "pages": 3
+  },
+  {
+   "id": "notebook-2-19",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.19"
+   ],
+   "title": "Using the Lagrange Method",
+   "file": "files/kat/notebook/vol-2/W08-kat-notebook-vol2-ch19-using-the-lagrange-method.pdf",
+   "size": 3336196,
+   "pages": 4
+  },
+  {
+   "id": "notebook-3-5",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.5"
+   ],
+   "title": "Averages",
+   "file": "files/kat/notebook/vol-3/W09-kat-notebook-vol3-ch05-averages.pdf",
+   "size": 3544735,
+   "pages": 3
+  },
+  {
+   "id": "notebook-3-4",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.4"
+   ],
+   "title": "Triple Integrals",
+   "file": "files/kat/notebook/vol-3/W09-kat-notebook-vol3-ch04-triple-integrals.pdf",
+   "size": 4110963,
+   "pages": 5
+  },
+  {
+   "id": "notebook-1-5",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.5"
+   ],
+   "title": "The Dot Product",
+   "file": "files/kat/notebook/vol-1/W02-kat-notebook-vol1-ch05-the-dot-product.pdf",
+   "size": 3868192,
+   "pages": 4
+  },
+  {
+   "id": "notebook-1-13",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.13"
+   ],
+   "title": "Inverse Matrices",
+   "file": "files/kat/notebook/vol-1/W03-kat-notebook-vol1-ch13-inverse-matrices.pdf",
+   "size": 2896448,
+   "pages": 3
+  },
+  {
+   "id": "notebook-1-18",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.18"
+   ],
+   "title": "Computing Determinants",
+   "file": "files/kat/notebook/vol-1/W04-kat-notebook-vol1-ch18-computing-determinants.pdf",
+   "size": 4183147,
+   "pages": 6
+  },
+  {
+   "id": "notebook-1-7",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.7"
+   ],
+   "title": "Intro to Vector Calculus",
+   "file": "files/kat/notebook/vol-1/W02-kat-notebook-vol1-ch07-intro-to-vector-calculus.pdf",
+   "size": 2216267,
+   "pages": 3
+  },
+  {
+   "id": "notebook-4-8",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.8"
+   ],
+   "title": "Differential Forms in 3-D",
+   "file": "files/kat/notebook/vol-4/W13-kat-notebook-vol4-ch08-differential-forms-in-3-d.pdf",
+   "size": 6805960,
+   "pages": 6
+  },
+  {
+   "id": "notebook-3-1",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.1"
+   ],
+   "title": "Defining Integrals",
+   "file": "files/kat/notebook/vol-3/W09-kat-notebook-vol3-ch01-defining-integrals.pdf",
+   "size": 2207475,
+   "pages": 2
+  },
+  {
+   "id": "notebook-2-14",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.14"
+   ],
+   "title": "Optimization",
+   "file": "files/kat/notebook/vol-2/W08-kat-notebook-vol2-ch14-optimization.pdf",
+   "size": 4963098,
+   "pages": 4
+  },
+  {
+   "id": "notebook-1-9",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.9"
+   ],
+   "title": "Matrices",
+   "file": "files/kat/notebook/vol-1/W03-kat-notebook-vol1-ch09-matrices.pdf",
+   "size": 2195521,
+   "pages": 2
+  },
+  {
+   "id": "notebook-2-15",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.15"
+   ],
+   "title": "Linear Regression",
+   "file": "files/kat/notebook/vol-2/W08-kat-notebook-vol2-ch15-linear-regression.pdf",
+   "size": 3383208,
+   "pages": 3
+  },
+  {
+   "id": "notebook-3-14",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.14"
+   ],
+   "title": "Spherical Coordinates",
+   "file": "files/kat/notebook/vol-3/W11-kat-notebook-vol3-ch14-spherical-coordinates.pdf",
+   "size": 2038238,
+   "pages": 2
+  },
+  {
+   "id": "notebook-4-10",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.10"
+   ],
+   "title": "Gauss's Theorem",
+   "file": "files/kat/notebook/vol-4/W14-kat-notebook-vol4-ch10-gausss-theorem.pdf",
+   "size": 3672088,
+   "pages": 3
+  },
+  {
+   "id": "notebook-2-18",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.18"
+   ],
+   "title": "The Lagrange Multiplier",
+   "file": "files/kat/notebook/vol-2/W08-kat-notebook-vol2-ch18-the-lagrange-multiplier.pdf",
+   "size": 3425326,
+   "pages": 3
+  },
+  {
+   "id": "notebook-3-7",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.7"
+   ],
+   "title": "Moments of Inertia",
+   "file": "files/kat/notebook/vol-3/W10-kat-notebook-vol3-ch07-moments-of-inertia.pdf",
+   "size": 3747425,
+   "pages": 4
+  },
+  {
+   "id": "notebook-2-17",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.17"
+   ],
+   "title": "Constrained Optimization",
+   "file": "files/kat/notebook/vol-2/W08-kat-notebook-vol2-ch17-constrained-optimization.pdf",
+   "size": 3735246,
+   "pages": 4
+  },
+  {
+   "id": "notebook-4-2",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.2"
+   ],
+   "title": "Path Integrals",
+   "file": "files/kat/notebook/vol-4/W12-kat-notebook-vol4-ch02-path-integrals.pdf",
+   "size": 2426140,
+   "pages": 2
+  },
+  {
+   "id": "notebook-2-8",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.8"
+   ],
+   "title": "The Implicit Function Theorem",
+   "file": "files/kat/notebook/vol-2/W06-kat-notebook-vol2-ch08-the-implicit-function-theorem.pdf",
+   "size": 1350361,
+   "pages": 2
+  },
+  {
+   "id": "notebook-1-8",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.8"
+   ],
+   "title": "Vector Calculus & Motion",
+   "file": "files/kat/notebook/vol-1/W02-kat-notebook-vol1-ch08-vector-calculus-motion.pdf",
+   "size": 3972481,
+   "pages": 5
+  },
+  {
+   "id": "notebook-4-7",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.7"
+   ],
+   "title": "Grad, Curl, & Div",
+   "file": "files/kat/notebook/vol-4/W13-kat-notebook-vol4-ch07-grad-curl-div.pdf",
+   "size": 4303239,
+   "pages": 4
+  },
+  {
+   "id": "notebook-1-16",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    4
+   ],
+   "ch": [
+    "1.16"
+   ],
+   "title": "Algebraic Determinants",
+   "file": "files/kat/notebook/vol-1/W04-kat-notebook-vol1-ch16-algebraic-determinants.pdf",
+   "size": 2320837,
+   "pages": 3
+  },
+  {
+   "id": "notebook-4-4",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.4"
+   ],
+   "title": "Independence of Path",
+   "file": "files/kat/notebook/vol-4/W12-kat-notebook-vol4-ch04-independence-of-path.pdf",
+   "size": 3033619,
+   "pages": 3
+  },
+  {
+   "id": "notebook-2-6",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.6"
+   ],
+   "title": "Differentiation Rules",
+   "file": "files/kat/notebook/vol-2/W06-kat-notebook-vol2-ch06-differentiation-rules.pdf",
+   "size": 3251155,
+   "pages": 4
+  },
+  {
+   "id": "notebook-2-3",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.3"
+   ],
+   "title": "The Derivative",
+   "file": "files/kat/notebook/vol-2/W05-kat-notebook-vol2-ch03-the-derivative.pdf",
+   "size": 4148728,
+   "pages": 5
+  },
+  {
+   "id": "notebook-2-16",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    8
+   ],
+   "ch": [
+    "2.16"
+   ],
+   "title": "Game Theory & Nash Equilibria",
+   "file": "files/kat/notebook/vol-2/W08-kat-notebook-vol2-ch16-game-theory-nash-equilibria.pdf",
+   "size": 2095935,
+   "pages": 2
+  },
+  {
+   "id": "notebook-4-5",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.5"
+   ],
+   "title": "Work, Circulation, & Flux",
+   "file": "files/kat/notebook/vol-4/W12-kat-notebook-vol4-ch05-work-circulation-flux.pdf",
+   "size": 3039496,
+   "pages": 3
+  },
+  {
+   "id": "notebook-1-4",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.4"
+   ],
+   "title": "Vectors",
+   "file": "files/kat/notebook/vol-1/W01-kat-notebook-vol1-ch04-vectors.pdf",
+   "size": 3841629,
+   "pages": 4
+  },
+  {
+   "id": "notebook-3-10",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.10"
+   ],
+   "title": "Probability & Integration",
+   "file": "files/kat/notebook/vol-3/W10-kat-notebook-vol3-ch10-probability-integration.pdf",
+   "size": 3765010,
+   "pages": 4
+  },
+  {
+   "id": "notebook-1-3",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    1
+   ],
+   "ch": [
+    "1.3"
+   ],
+   "title": "Coordinates",
+   "file": "files/kat/notebook/vol-1/W01-kat-notebook-vol1-ch03-coordinates.pdf",
+   "size": 1210202,
+   "pages": 2
+  },
+  {
+   "id": "notebook-2-5",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    6
+   ],
+   "ch": [
+    "2.5"
+   ],
+   "title": "The Chain Rule",
+   "file": "files/kat/notebook/vol-2/W06-kat-notebook-vol2-ch05-the-chain-rule.pdf",
+   "size": 2501068,
+   "pages": 3
+  },
+  {
+   "id": "notebook-4-1",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    12
+   ],
+   "ch": [
+    "4.1"
+   ],
+   "title": "Fields",
+   "file": "files/kat/notebook/vol-4/W12-kat-notebook-vol4-ch01-fields.pdf",
+   "size": 2234877,
+   "pages": 2
+  },
+  {
+   "id": "notebook-1-12",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.12"
+   ],
+   "title": "Row Reduction",
+   "file": "files/kat/notebook/vol-1/W03-kat-notebook-vol1-ch12-row-reduction.pdf",
+   "size": 2748751,
+   "pages": 2
+  },
+  {
+   "id": "notebook-3-15",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.15"
+   ],
+   "title": "Changes of Variables",
+   "file": "files/kat/notebook/vol-3/W11-kat-notebook-vol3-ch15-changes-of-variables.pdf",
+   "size": 1837074,
+   "pages": 2
+  },
+  {
+   "id": "notebook-2-12-2-13",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.12",
+    "2.13"
+   ],
+   "title": "Taylor Series / Computing Taylor Series",
+   "file": "files/kat/notebook/vol-2/W07-kat-notebook-vol2-ch12-13-taylor-series.pdf",
+   "size": 4462238,
+   "pages": 5
+  },
+  {
+   "id": "notebook-1-11",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.11"
+   ],
+   "title": "Matrices & Equations",
+   "file": "files/kat/notebook/vol-1/W03-kat-notebook-vol1-ch11-matrices-equations.pdf",
+   "size": 823290,
+   "pages": 1
+  },
+  {
+   "id": "notebook-4-6",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    13
+   ],
+   "ch": [
+    "4.6"
+   ],
+   "title": "Green's Theorem",
+   "file": "files/kat/notebook/vol-4/W13-kat-notebook-vol4-ch06-greens-theorem.pdf",
+   "size": 3878483,
+   "pages": 4
+  },
+  {
+   "id": "notebook-2-4",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    5
+   ],
+   "ch": [
+    "2.4"
+   ],
+   "title": "Differentiation",
+   "file": "files/kat/notebook/vol-2/W05-kat-notebook-vol2-ch04-differentiation.pdf",
+   "size": 3548443,
+   "pages": 5
+  },
+  {
+   "id": "notebook-1-10",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    3
+   ],
+   "ch": [
+    "1.10"
+   ],
+   "title": "Matrix Algebra",
+   "file": "files/kat/notebook/vol-1/W03-kat-notebook-vol1-ch10-matrix-algebra.pdf",
+   "size": 2250513,
+   "pages": 3
+  },
+  {
+   "id": "notebook-3-2",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.2"
+   ],
+   "title": "The Fubini Theorem",
+   "file": "files/kat/notebook/vol-3/W09-kat-notebook-vol3-ch02-the-fubini-theorem.pdf",
+   "size": 1812503,
+   "pages": 2
+  },
+  {
+   "id": "notebook-3-13",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.13"
+   ],
+   "title": "Cylindrical Coordinates",
+   "file": "files/kat/notebook/vol-3/W11-kat-notebook-vol3-ch13-cylindrical-coordinates.pdf",
+   "size": 3438784,
+   "pages": 3
+  },
+  {
+   "id": "notebook-3-17",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    11
+   ],
+   "ch": [
+    "3.17"
+   ],
+   "title": "Surface Integrals",
+   "file": "files/kat/notebook/vol-3/W11-kat-notebook-vol3-ch17-surface-integrals.pdf",
+   "size": 4567380,
+   "pages": 4
+  },
+  {
+   "id": "notebook-2-11",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.11"
+   ],
+   "title": "Linearization",
+   "file": "files/kat/notebook/vol-2/W07-kat-notebook-vol2-ch11-linearization.pdf",
+   "size": 3082482,
+   "pages": 3
+  },
+  {
+   "id": "notebook-2-9",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.9"
+   ],
+   "title": "Gradients",
+   "file": "files/kat/notebook/vol-2/W07-kat-notebook-vol2-ch09-gradients.pdf",
+   "size": 2401801,
+   "pages": 3
+  },
+  {
+   "id": "notebook-2-10",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    7
+   ],
+   "ch": [
+    "2.10"
+   ],
+   "title": "Tangent Spaces",
+   "file": "files/kat/notebook/vol-2/W07-kat-notebook-vol2-ch10-tangent-spaces.pdf",
+   "size": 3376008,
+   "pages": 4
+  },
+  {
+   "id": "notebook-3-11",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    10
+   ],
+   "ch": [
+    "3.11"
+   ],
+   "title": "Multiple Random Variables",
+   "file": "files/kat/notebook/vol-3/W10-kat-notebook-vol3-ch11-multiple-random-variables.pdf",
+   "size": 5700423,
+   "pages": 5
+  },
+  {
+   "id": "notebook-4-9",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    14
+   ],
+   "ch": [
+    "4.9"
+   ],
+   "title": "Integrating 2-Forms",
+   "file": "files/kat/notebook/vol-4/W14-kat-notebook-vol4-ch09-integrating-2-forms.pdf",
+   "size": 4421617,
+   "pages": 4
+  },
+  {
+   "id": "notebook-1-6",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    2
+   ],
+   "ch": [
+    "1.6"
+   ],
+   "title": "The Cross Product",
+   "file": "files/kat/notebook/vol-1/W02-kat-notebook-vol1-ch06-the-cross-product.pdf",
+   "size": 5354560,
+   "pages": 5
+  },
+  {
+   "id": "notebook-3-3",
+   "src": "kat",
+   "kind": "notebook",
+   "group": "chapter",
+   "weeks": [
+    9
+   ],
+   "ch": [
+    "3.3"
+   ],
+   "title": "Double Integrals",
+   "file": "files/kat/notebook/vol-3/W09-kat-notebook-vol3-ch03-double-integrals.pdf",
+   "size": 2916375,
+   "pages": 3
+  },
+  {
+   "id": "recitation-01",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    1,
+    2
+   ],
+   "title": "Recitation notes",
+   "topics": "Parametrization, vectors, dot, cross and scalar triple products, unit tangent and normal, arclength",
+   "kat_label": "Weeks 0 and 1",
+   "start": {
+    "2": 8
+   },
+   "file": "files/kat/recitations/W01-W02-kat-recitation-vector-calculus.pdf",
+   "size": 9198952,
+   "pages": 37
+  },
+  {
+   "id": "recitation-02",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    3
+   ],
+   "title": "Recitation notes",
+   "topics": "Matrices, transpose, matrix products, row reduction, back-substitution, inverses",
+   "kat_label": "Week 2",
+   "file": "files/kat/recitations/W03-kat-recitation-matrix-algebra.pdf",
+   "size": 9519096,
+   "pages": 46
+  },
+  {
+   "id": "recitation-03",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    4
+   ],
+   "title": "Recitation notes",
+   "topics": "Bases, change of basis, linear transformations, determinants and their geometry",
+   "kat_label": "Week 3",
+   "file": "files/kat/recitations/W04-kat-recitation-linear-transformations.pdf",
+   "size": 10328998,
+   "pages": 41
+  },
+  {
+   "id": "recitation-04",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    5
+   ],
+   "title": "Recitation notes",
+   "topics": "Multivariate functions, partial derivatives, the derivative as a matrix, sensitivity, polar coordinates",
+   "kat_label": "Week 4",
+   "file": "files/kat/recitations/W05-kat-recitation-the-derivative.pdf",
+   "size": 11636147,
+   "pages": 17
+  },
+  {
+   "id": "recitation-05",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    6
+   ],
+   "title": "Recitation notes",
+   "topics": "Differentiation as a linear operator, chain rule, inverse and implicit function theorems",
+   "kat_label": "Week 5",
+   "file": "files/kat/recitations/W06-kat-recitation-differentiation.pdf",
+   "size": 11988518,
+   "pages": 20
+  },
+  {
+   "id": "recitation-06",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    7
+   ],
+   "title": "Recitation notes",
+   "topics": "Level sets, gradients, tangent planes, differentials, relative rates, Taylor expansion",
+   "kat_label": "Week 6",
+   "file": "files/kat/recitations/W07-kat-recitation-approximation.pdf",
+   "size": 4436361,
+   "pages": 18
+  },
+  {
+   "id": "recitation-07",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    8
+   ],
+   "title": "Recitation notes",
+   "topics": "Critical points, extrema, boundary conditions, substitution, Lagrange multipliers",
+   "kat_label": "Week 7",
+   "file": "files/kat/recitations/W08-kat-recitation-optimization.pdf",
+   "size": 3963582,
+   "pages": 16
+  },
+  {
+   "id": "recitation-08",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    9
+   ],
+   "title": "Recitation notes",
+   "topics": "Multivariate integrals, Fubini, areas and volumes, averages",
+   "kat_label": "Week 8",
+   "file": "files/kat/recitations/W09-kat-recitation-integrals-averages.pdf",
+   "size": 3860640,
+   "pages": 16
+  },
+  {
+   "id": "recitation-09",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    10
+   ],
+   "title": "Recitation notes",
+   "topics": "Centroids, center of mass, moment of inertia, probability densities, expectation, variance, marginalization",
+   "kat_label": "Week 9",
+   "file": "files/kat/recitations/W10-kat-recitation-mass-probability.pdf",
+   "size": 4266362,
+   "pages": 20
+  },
+  {
+   "id": "recitation-10",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    11
+   ],
+   "title": "Recitation notes",
+   "topics": "Polar, cylindrical and spherical coordinates, Gaussians, change of variables, surface integrals",
+   "kat_label": "Week 10",
+   "file": "files/kat/recitations/W11-kat-recitation-changing-coordinates.pdf",
+   "size": 5458504,
+   "pages": 23
+  },
+  {
+   "id": "recitation-11",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    12
+   ],
+   "title": "Recitation notes",
+   "topics": "Scalar and vector fields, 1-forms, path integrals, independence of path, potentials, work",
+   "kat_label": "Week 11",
+   "file": "files/kat/recitations/W12-kat-recitation-path-integrals.pdf",
+   "size": 7016866,
+   "pages": 28
+  },
+  {
+   "id": "recitation-12",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    13
+   ],
+   "title": "Recitation notes",
+   "topics": "Work, circulation, flux, Green's Theorem, div and curl, flux 2-form, wedge product",
+   "kat_label": "Week 12",
+   "file": "files/kat/recitations/W13-kat-recitation-differential-forms.pdf",
+   "size": 7002566,
+   "pages": 21
+  },
+  {
+   "id": "recitation-13",
+   "src": "kat",
+   "kind": "recitation",
+   "group": "class",
+   "weeks": [
+    14
+   ],
+   "title": "Recitation notes",
+   "topics": "Integrating 2-forms, flux across a surface, Gauss' and Stokes' Theorems",
+   "kat_label": "Week 13",
+   "file": "files/kat/recitations/W14-kat-recitation-the-fundamental-theorem.pdf",
+   "size": 5625994,
+   "pages": 19
+  },
+  {
+   "id": "oh-jan-19",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    1,
+    2
+   ],
+   "title": "Office hours, Jan 19",
+   "topics": "Planes, scalar triple product, Quiz 0 walkthrough",
+   "kat_label": "Week 0",
+   "file": "files/kat/office-hours/W01-kat-office-hours-jan-19.pdf",
+   "size": 2174264,
+   "pages": 11
+  },
+  {
+   "id": "oh-jan-18",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    2
+   ],
+   "title": "Office hours, Jan 18",
+   "topics": "Dot, cross and triple products, plane through a point, arclength",
+   "kat_label": "Week 1",
+   "file": "files/kat/office-hours/W02-kat-office-hours-jan-18.pdf",
+   "size": 1259013,
+   "pages": 5
+  },
+  {
+   "id": "oh-jan-25",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    3
+   ],
+   "title": "Office hours, Jan 25",
+   "topics": "Inverses, row reduction, solving Ax = b, parametric and implicit planes",
+   "kat_label": "Week 2",
+   "file": "files/kat/office-hours/W03-kat-office-hours-jan-25.pdf",
+   "size": 1990452,
+   "pages": 9
+  },
+  {
+   "id": "oh-feb-1",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    4
+   ],
+   "title": "Office hours, Feb 1",
+   "topics": "Determinants three ways, area and volume, block diagonal matrices",
+   "kat_label": "Week 3",
+   "file": "files/kat/office-hours/W04-kat-office-hours-feb-1.pdf",
+   "size": 1964397,
+   "pages": 7
+  },
+  {
+   "id": "oh-feb-2",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    4
+   ],
+   "title": "Office hours, Feb 2",
+   "topics": "Invertibility, composing transformations, bases, shears",
+   "kat_label": "Week 3",
+   "file": "files/kat/office-hours/W04-kat-office-hours-feb-2.pdf",
+   "size": 1680765,
+   "pages": 9
+  },
+  {
+   "id": "oh-feb-8",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    5
+   ],
+   "title": "Office hours, Feb 8",
+   "topics": "The derivative as a matrix, sensitivity, rates of change",
+   "kat_label": "Week 4",
+   "file": "files/kat/office-hours/W05-kat-office-hours-feb-8.pdf",
+   "size": 1272751,
+   "pages": 6
+  },
+  {
+   "id": "oh-feb-9",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    5
+   ],
+   "title": "Office hours, Feb 9",
+   "topics": "Inverse and determinant review, sensitivity, polar coordinates",
+   "kat_label": "Week 4",
+   "file": "files/kat/office-hours/W05-kat-office-hours-feb-9.pdf",
+   "size": 2149808,
+   "pages": 10
+  },
+  {
+   "id": "oh-feb-15",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    6
+   ],
+   "title": "Office hours, Feb 15",
+   "topics": "Chain rule and dimensions, invertibility, a requiz problem",
+   "kat_label": "Week 5",
+   "file": "files/kat/office-hours/W06-kat-office-hours-feb-15.pdf",
+   "size": 1638777,
+   "pages": 7
+  },
+  {
+   "id": "oh-feb-16",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    6
+   ],
+   "title": "Office hours, Feb 16",
+   "topics": "Chain rule, inverse and implicit function theorems",
+   "kat_label": "Week 5",
+   "file": "files/kat/office-hours/W06-kat-office-hours-feb-16.pdf",
+   "size": 2009584,
+   "pages": 9
+  },
+  {
+   "id": "oh-feb-23",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    7
+   ],
+   "title": "Office hours, Feb 23",
+   "topics": "Differentials, linearization, tangent planes, Taylor series",
+   "kat_label": "Week 6",
+   "file": "files/kat/office-hours/W07-kat-office-hours-feb-23.pdf",
+   "size": 2397618,
+   "pages": 12
+  },
+  {
+   "id": "oh-mar-1",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    8
+   ],
+   "title": "Office hours, Mar 1",
+   "topics": "Hessian, Lagrange multipliers, extrema on a disk",
+   "kat_label": "Week 7",
+   "file": "files/kat/office-hours/W08-kat-office-hours-mar-1.pdf",
+   "size": 1094091,
+   "pages": 4
+  },
+  {
+   "id": "oh-mar-2",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    8
+   ],
+   "title": "Office hours, Mar 2",
+   "topics": "Classifying critical points, global extrema, Lagrange",
+   "kat_label": "Week 7",
+   "file": "files/kat/office-hours/W08-kat-office-hours-mar-2.pdf",
+   "size": 1475316,
+   "pages": 8
+  },
+  {
+   "id": "oh-mar-15",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    9
+   ],
+   "title": "Office hours, Mar 15",
+   "topics": "Changing order of integration, setting up triple integrals",
+   "kat_label": "Week 8",
+   "file": "files/kat/office-hours/W09-kat-office-hours-mar-15.pdf",
+   "size": 802986,
+   "pages": 4
+  },
+  {
+   "id": "oh-mar-16",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    9
+   ],
+   "title": "Office hours, Mar 16",
+   "topics": "Separable integrals, averages, domains of integration",
+   "kat_label": "Week 8",
+   "file": "files/kat/office-hours/W09-kat-office-hours-mar-16.pdf",
+   "size": 1393207,
+   "pages": 8
+  },
+  {
+   "id": "oh-mar-23",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    10
+   ],
+   "title": "Office hours, Mar 23",
+   "topics": "Moment of inertia, joint densities, probabilities",
+   "kat_label": "Week 9",
+   "file": "files/kat/office-hours/W10-kat-office-hours-mar-23.pdf",
+   "size": 1341942,
+   "pages": 6
+  },
+  {
+   "id": "oh-mar-29",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    11
+   ],
+   "title": "Office hours, Mar 29",
+   "topics": "Surface area and surface integrals",
+   "kat_label": "Week 10",
+   "file": "files/kat/office-hours/W11-kat-office-hours-mar-29.pdf",
+   "size": 926595,
+   "pages": 4
+  },
+  {
+   "id": "oh-mar-30",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    11
+   ],
+   "title": "Office hours, Mar 30",
+   "topics": "Cylinder volumes, spherical coordinates, moment of inertia of a shell",
+   "kat_label": "Week 10",
+   "file": "files/kat/office-hours/W11-kat-office-hours-mar-30.pdf",
+   "size": 1740711,
+   "pages": 8
+  },
+  {
+   "id": "oh-apr-5",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    12
+   ],
+   "title": "Office hours, Apr 5",
+   "topics": "1-form integrals and scalar path integrals",
+   "kat_label": "Week 11",
+   "file": "files/kat/office-hours/W12-kat-office-hours-apr-5.pdf",
+   "size": 548106,
+   "pages": 2
+  },
+  {
+   "id": "oh-apr-6",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    12
+   ],
+   "title": "Office hours, Apr 6",
+   "topics": "Work, gradient 1-forms, independence of path",
+   "kat_label": "Week 11",
+   "file": "files/kat/office-hours/W12-kat-office-hours-apr-6.pdf",
+   "size": 970318,
+   "pages": 6
+  },
+  {
+   "id": "oh-apr-13",
+   "src": "kat",
+   "kind": "oh",
+   "group": "class",
+   "weeks": [
+    13
+   ],
+   "title": "Office hours, Apr 13",
+   "topics": "Loops and Green's Theorem, flux 2-forms, exterior derivative",
+   "kat_label": "Week 12",
+   "file": "files/kat/office-hours/W13-kat-office-hours-apr-13.pdf",
+   "size": 1412640,
+   "pages": 6
+  },
+  {
+   "id": "lecture-2024",
+   "src": "kat",
+   "kind": "lecture",
+   "group": "class",
+   "weeks": [
+    4
+   ],
+   "title": "Week 4 lecture notes (Sept 2024)",
+   "topics": "Linear transformations, bases, determinants",
+   "kat_label": "Week 4 (2024)",
+   "file": "files/kat/extra/W04-kat-lecture-2024-linear-transformations.pdf",
+   "size": 3647184,
+   "pages": 13
+  },
+  {
+   "id": "extra-plane",
+   "src": "kat",
+   "kind": "extra",
+   "group": "class",
+   "weeks": [
+    1
+   ],
+   "title": "Extra note: parametrizing a plane",
+   "file": "files/kat/extra/W01-kat-parametrization-of-a-plane.pdf",
+   "size": 700697,
+   "pages": 3
+  },
+  {
+   "id": "extra-basis",
+   "src": "kat",
+   "kind": "extra",
+   "group": "class",
+   "weeks": [
+    4
+   ],
+   "title": "Extra note: change of basis, clarified",
+   "file": "files/kat/extra/W04-kat-change-of-basis.pdf",
+   "size": 2630129,
+   "pages": 8
+  },
+  {
+   "id": "extra-path",
+   "src": "kat",
+   "kind": "extra",
+   "group": "class",
+   "weeks": [
+    12
+   ],
+   "title": "Extra note: path integrals on one page",
+   "file": "files/kat/extra/W12-kat-path-integrals.png",
+   "size": 315377
+  },
+  {
+   "id": "final-review",
+   "src": "kat",
+   "kind": "final",
+   "group": "final",
+   "weeks": [],
+   "title": "Final exam review, every week",
+   "jump": {
+    "1": 1,
+    "2": 3,
+    "3": 7,
+    "4": 11,
+    "5": 17,
+    "6": 18,
+    "7": 19,
+    "8": 21,
+    "9": 24,
+    "10": 26,
+    "11": 30,
+    "12": 34,
+    "13": 43,
+    "14": 51
+   },
+   "file": "files/kat/final-review/kat-final-review-all-weeks.pdf",
+   "size": 17474282,
+   "pages": 54
+  },
+  {
+   "id": "final-review-anna",
+   "src": "kat",
+   "kind": "final",
+   "group": "final",
+   "weeks": [],
+   "title": "Review session with Anna, Apr 28",
+   "topics": "Worked problems: Gauss' Theorem, linear algebra, change of variables, probability",
+   "file": "files/kat/final-review/kat-anna-review-session.pdf",
+   "size": 4960265,
+   "pages": 20
+  },
+  {
+   "id": "kat-note",
+   "src": "kat",
+   "kind": "page",
+   "group": "intro",
+   "weeks": [],
+   "title": "Note on the notes",
+   "page": "kat-note-on-the-notes"
+  }
+ ],
+ "modules": [
+  {
+   "name": "admin stuff",
+   "week": null,
+   "items": [
+    {
+     "item": "office-hours",
+     "indent": 0,
+     "as": "OFFICE HOURS"
+    },
+    {
+     "item": "faqs",
+     "indent": 0,
+     "as": "FAQs"
+    },
+    {
+     "header": "fun stuff"
+    },
+    {
+     "item": "festival-of-linear-algebra-memes",
+     "indent": 1,
+     "as": "Festival of Linear Algebra Memes"
+    },
+    {
+     "item": "festival-of-differential-memes",
+     "indent": 1,
+     "as": "Festival of Differential Memes"
+    },
+    {
+     "item": "festival-of-integral-memes",
+     "indent": 1,
+     "as": "Festival of Integral Memes"
+    },
+    {
+     "item": "festival-of-form-and-field-memes",
+     "indent": 1,
+     "as": "Festival of Form and Field Memes"
+    },
+    {
+     "item": "regrade-requests",
+     "indent": 0,
+     "as": "Regrade Requests"
+    },
+    {
+     "item": "participation-form",
+     "indent": 0,
+     "as": "Participation Form.pdf"
+    },
+    {
+     "text": "Mid-Semester Course Feedback",
+     "indent": 0,
+     "note": "Closed survey"
+    },
+    {
+     "header": "Dr. Cooper's slides"
+    },
+    {
+     "item": "slides-week-01",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-02",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-03",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-04",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-05",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-06",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-07",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-08",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-09",
+     "indent": 1,
+     "as": null
+    },
+    {
+     "item": "slides-week-10",
+     "indent": 1,
+     "as": null
+    }
+   ]
+  },
+  {
+   "name": "WEEK 1 : TO DO",
+   "week": 1,
+   "items": [
+    {
+     "item": "week-01-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 1"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-1-1",
+     "indent": 1,
+     "as": "Vol 1 : Ch 1 : Lines & Planes"
+    },
+    {
+     "item": "watching-guide-1-1",
+     "indent": 2,
+     "as": "watching guide 1.1"
+    },
+    {
+     "item": "video-1-2",
+     "indent": 1,
+     "as": "Vol 1 : Ch 2 : Curves & Surfaces"
+    },
+    {
+     "item": "watching-guide-1-2",
+     "indent": 2,
+     "as": "watching guide 1.2"
+    },
+    {
+     "item": "video-1-3",
+     "indent": 1,
+     "as": "Vol 1 : Ch 3 : Coordinates"
+    },
+    {
+     "item": "watching-guide-1-3",
+     "indent": 2,
+     "as": "watching guide 1.3"
+    },
+    {
+     "item": "video-1-4",
+     "indent": 1,
+     "as": "Vol 1 : Ch 4 : Vectors"
+    },
+    {
+     "item": "watching-guide-1-4",
+     "indent": 2,
+     "as": "watching guide 1.4"
+    },
+    {
+     "header": "PrepQuiz (PRACTICE)"
+    },
+    {
+     "item": "week-1-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-1-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "QUIZ 1 (in Friday lab 8/28)"
+    },
+    {
+     "item": "practice-quiz-2023",
+     "indent": 0,
+     "as": "1410 WEEK 0 QUIZ PRACTICE 2023A.pdf"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 2 : TO DO",
+   "week": 2,
+   "items": [
+    {
+     "item": "week-02-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 2"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-1-5",
+     "indent": 1,
+     "as": "Vol 1 : Ch 5 : The Dot Product"
+    },
+    {
+     "item": "watching-guide-1-5",
+     "indent": 2,
+     "as": "watching guide 1.5"
+    },
+    {
+     "item": "video-1-6",
+     "indent": 1,
+     "as": "Vol 1 : Ch 6 : The Cross Product"
+    },
+    {
+     "item": "watching-guide-1-6",
+     "indent": 2,
+     "as": "watching guide 1.6"
+    },
+    {
+     "item": "video-1-7",
+     "indent": 1,
+     "as": "Vol 1 : Ch 7 : Intro to Vector Calculus"
+    },
+    {
+     "item": "watching-guide-1-7",
+     "indent": 2,
+     "as": "watching guide 1.7"
+    },
+    {
+     "item": "video-1-8",
+     "indent": 1,
+     "as": "Vol 1 : Ch 8 : Vector Calculus & Motion"
+    },
+    {
+     "item": "watching-guide-1-8",
+     "indent": 2,
+     "as": "watching guide 1.8"
+    },
+    {
+     "item": "video-1-interlude",
+     "indent": 1,
+     "as": "Vol 1 : INTERLUDE..."
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-2-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-2-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-2-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-02-study-guide",
+     "indent": 1,
+     "as": "WEEK 2 study guide"
+    },
+    {
+     "header": "QUIZ 2 (in Friday lab 9/4)"
+    },
+    {
+     "item": "quiz-2-solutions",
+     "indent": 0,
+     "as": "Quiz2solns.pdf"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 3 : TO DO",
+   "week": 3,
+   "items": [
+    {
+     "item": "week-03-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 3"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-1-9",
+     "indent": 1,
+     "as": "Vol 1 : Ch 9 : Matrices"
+    },
+    {
+     "item": "watching-guide-1-9",
+     "indent": 2,
+     "as": "watching guide 1.9"
+    },
+    {
+     "item": "video-1-10",
+     "indent": 1,
+     "as": "Vol 1 : Ch 10 : Matrix Algebra"
+    },
+    {
+     "item": "watching-guide-1-10",
+     "indent": 2,
+     "as": "watching guide 1.10"
+    },
+    {
+     "item": "video-1-11",
+     "indent": 1,
+     "as": "Vol 1 : Ch 11 : Matrices & Equations"
+    },
+    {
+     "item": "watching-guide-1-11",
+     "indent": 2,
+     "as": "watching guide 1.11"
+    },
+    {
+     "item": "video-1-12",
+     "indent": 1,
+     "as": "Vol 1 : Ch 12 : Row Reduction"
+    },
+    {
+     "item": "watching-guide-1-12",
+     "indent": 2,
+     "as": "watching guide 1.12"
+    },
+    {
+     "item": "video-1-13",
+     "indent": 1,
+     "as": "Vol 1 : Ch 13 : Inverse Matrices"
+    },
+    {
+     "item": "watching-guide-1-13",
+     "indent": 2,
+     "as": "watching guide 1.13"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-3-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-3-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-3-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-03-study-guide",
+     "indent": 1,
+     "as": "WEEK 3 study guide"
+    },
+    {
+     "header": "NO QUIZ THIS WEEK but here's two forms of a fake Quiz 3 to think about"
+    },
+    {
+     "item": "practice-quiz-3",
+     "indent": 0,
+     "as": "Quiz 3.pdf"
+    },
+    {
+     "item": "practice-problem-slides",
+     "indent": 0,
+     "as": "1410-wk3.pdf"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 4 : TO DO",
+   "week": 4,
+   "items": [
+    {
+     "item": "week-04-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 4"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-1-14",
+     "indent": 1,
+     "as": "Vol 1 : Ch 14 : Linear Transformations"
+    },
+    {
+     "item": "watching-guide-1-14",
+     "indent": 2,
+     "as": "watching guide 1.14"
+    },
+    {
+     "item": "video-1-15",
+     "indent": 1,
+     "as": "Vol 1 : Ch 15 : Coordinate Changes"
+    },
+    {
+     "item": "watching-guide-1-15",
+     "indent": 2,
+     "as": "watching guide 1.15"
+    },
+    {
+     "item": "video-1-16",
+     "indent": 1,
+     "as": "Vol 1 : Ch 16 : Algebraic Determinants"
+    },
+    {
+     "item": "watching-guide-1-16",
+     "indent": 2,
+     "as": "watching guide 1.16"
+    },
+    {
+     "item": "video-1-17",
+     "indent": 1,
+     "as": "Vol 1 : Ch 17 : Geometric Determinants"
+    },
+    {
+     "item": "watching-guide-1-17",
+     "indent": 2,
+     "as": "watching guide 1.17"
+    },
+    {
+     "item": "video-1-18",
+     "indent": 1,
+     "as": "Vol 1 : Ch 18 : Computing Determinants"
+    },
+    {
+     "item": "watching-guide-1-18",
+     "indent": 2,
+     "as": "watching guide 1.18"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-4-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-4-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-4-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-04-study-guide",
+     "indent": 1,
+     "as": "WEEK 4 study guide"
+    },
+    {
+     "header": "QUIZ 4 (in Friday lab 9/18)"
+    },
+    {
+     "item": "quiz-4-solutions",
+     "indent": 0,
+     "as": "Solutions to Quiz 4"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 5 : TO DO",
+   "week": 5,
+   "items": [
+    {
+     "item": "week-05-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 5"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-2-1",
+     "indent": 1,
+     "as": "Vol 2 : Ch 1 : Multivariate Functions"
+    },
+    {
+     "item": "video-2-2",
+     "indent": 1,
+     "as": "Vol 2 : Ch 2 : Partial Derivatives"
+    },
+    {
+     "item": "watching-guide-2-2",
+     "indent": 2,
+     "as": "watching guide 2.2"
+    },
+    {
+     "item": "video-2-3",
+     "indent": 1,
+     "as": "Vol 2 : Ch 3 : The Derivative"
+    },
+    {
+     "item": "watching-guide-2-3",
+     "indent": 2,
+     "as": "watching guide 2.3"
+    },
+    {
+     "item": "video-2-4",
+     "indent": 1,
+     "as": "Vol 2 : Ch 4 : Differentiation"
+    },
+    {
+     "item": "watching-guide-2-4",
+     "indent": 2,
+     "as": "watching guide 2.4"
+    },
+    {
+     "item": "week-05-a-note-on-sensitivities",
+     "indent": 2,
+     "as": "a note on sensitivities"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-5-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-5-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-5-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-05-study-guide",
+     "indent": 1,
+     "as": "WEEK 5 study guide"
+    },
+    {
+     "header": "QUIZ 5 (in Friday lab 9/25)"
+    },
+    {
+     "item": "quiz-5-solutions",
+     "indent": 0,
+     "as": "Quiz 5 solutions"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 6 : TO DO",
+   "week": 6,
+   "items": [
+    {
+     "item": "week-06-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 6"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-2-5",
+     "indent": 1,
+     "as": "Vol 2 : Ch 5 : The Chain Rule"
+    },
+    {
+     "item": "watching-guide-2-5",
+     "indent": 2,
+     "as": "watching guide 2.5"
+    },
+    {
+     "item": "video-2-6",
+     "indent": 1,
+     "as": "Vol 2 : Ch 6 : Differentiation Rules"
+    },
+    {
+     "item": "watching-guide-2-6",
+     "indent": 2,
+     "as": "watching guide 2.6"
+    },
+    {
+     "item": "video-2-7",
+     "indent": 1,
+     "as": "Vol 2 : Ch 7 : The Inverse Function Theorem"
+    },
+    {
+     "item": "watching-guide-2-7",
+     "indent": 2,
+     "as": "watching guide 2.7"
+    },
+    {
+     "item": "video-2-8",
+     "indent": 1,
+     "as": "Vol 2 : Ch 8 : The Implicit Function Theorem"
+    },
+    {
+     "item": "watching-guide-2-8",
+     "indent": 2,
+     "as": "watching guide 2.8"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-6-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-6-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-6-practice-problems",
+     "indent": 0
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-06-no-quiz-this-week",
+     "indent": 1,
+     "as": "NO QUIZ THIS WEEK"
+    },
+    {
+     "header": "NO QUIZ WEEK 6"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 7 : TO DO",
+   "week": 7,
+   "items": [
+    {
+     "item": "week-07-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 7"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-2-9",
+     "indent": 1,
+     "as": "Vol 2 : Ch 9 : Gradients"
+    },
+    {
+     "item": "watching-guide-2-9",
+     "indent": 2,
+     "as": "watching guide 2.9"
+    },
+    {
+     "item": "video-2-10",
+     "indent": 1,
+     "as": "Vol 2 : Ch 10 : Tangent Spaces"
+    },
+    {
+     "item": "watching-guide-2-10",
+     "indent": 2,
+     "as": "watching guide 2.10"
+    },
+    {
+     "item": "video-2-11",
+     "indent": 1,
+     "as": "Vol 2 : Ch 11 : Linearization"
+    },
+    {
+     "item": "watching-guide-2-11",
+     "indent": 2,
+     "as": "watching guide 2.11"
+    },
+    {
+     "item": "video-2-12",
+     "indent": 1,
+     "as": "Vol 2 : Ch 12 : Taylor Series"
+    },
+    {
+     "item": "video-2-13",
+     "indent": 1,
+     "as": "Vol 2 : Ch 13 : Computing Taylor Series"
+    },
+    {
+     "item": "watching-guide-2-12-2-13",
+     "indent": 2,
+     "as": "watching guide 2.12 - 2.13"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-7-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-7-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-7-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-07-study-guide",
+     "indent": 1,
+     "as": "WEEK 7 study guide"
+    },
+    {
+     "header": "QUIZ 7 (in Friday lab 10/9)"
+    },
+    {
+     "item": "quiz-7-solutions",
+     "indent": 0,
+     "as": "Quiz 7 solutions"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 8 : TO DO",
+   "week": 8,
+   "items": [
+    {
+     "item": "week-08-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 8"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-2-14",
+     "indent": 1,
+     "as": "Vol 2 : Ch 14 : Optimization"
+    },
+    {
+     "item": "watching-guide-2-14",
+     "indent": 2,
+     "as": "watching guide 2.14"
+    },
+    {
+     "item": "video-2-16",
+     "indent": 1,
+     "as": "Vol 2 : Ch 16 : Game Theory & Nash Equilibria"
+    },
+    {
+     "item": "watching-guide-2-16",
+     "indent": 2,
+     "as": "watching guide 2.16"
+    },
+    {
+     "item": "video-2-17",
+     "indent": 1,
+     "as": "Vol 2 : Ch 17 : Constrained Optimization"
+    },
+    {
+     "item": "watching-guide-2-17",
+     "indent": 2,
+     "as": "watching guide 2.17"
+    },
+    {
+     "item": "video-2-18",
+     "indent": 1,
+     "as": "Vol 2 : Ch 18 : The Lagrange Multiplier"
+    },
+    {
+     "item": "video-2-19",
+     "indent": 1,
+     "as": "Vol 2 : Ch 19 : Using the Lagrange Method"
+    },
+    {
+     "item": "watching-guide-2-18-2-19",
+     "indent": 2,
+     "as": "watching guide 2.18-2.19"
+    },
+    {
+     "header": "OPTIONAL BONUS CONTENT"
+    },
+    {
+     "item": "video-2-15",
+     "indent": 1,
+     "as": "Vol 2 : Ch 15 : Linear Regression"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-8-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-8-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-8-practice-problems",
+     "indent": 1
+    },
+    {
+     "item": "quiz-8-practice",
+     "indent": 1,
+     "as": "Additional Quiz 8 Practice"
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-08-study-guide",
+     "indent": 1,
+     "as": "WEEK 8 study guide"
+    },
+    {
+     "header": "QUIZ 8 (in Friday lab 10/16)"
+    },
+    {
+     "item": "quiz-8-solutions",
+     "indent": 0,
+     "as": "Quiz 8 solutions"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 9 : TO DO",
+   "week": 9,
+   "items": [
+    {
+     "item": "week-09-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 9"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-3-1",
+     "indent": 1,
+     "as": "Vol 3 : Ch 1 : Defining Integrals"
+    },
+    {
+     "item": "video-3-2",
+     "indent": 1,
+     "as": "Vol 3 : Ch 2 : The Fubini Theorem"
+    },
+    {
+     "item": "watching-guide-3-2",
+     "indent": 2,
+     "as": "watching guide 3.2"
+    },
+    {
+     "item": "video-3-3",
+     "indent": 1,
+     "as": "Vol 3 : Ch 3 : Double Integrals"
+    },
+    {
+     "item": "watching-guide-3-3",
+     "indent": 2,
+     "as": "watching guide 3.3"
+    },
+    {
+     "item": "video-3-4",
+     "indent": 1,
+     "as": "Vol 3 : Ch 4 : Triple Integrals"
+    },
+    {
+     "item": "watching-guide-3-4",
+     "indent": 2,
+     "as": "watching guide 3.4"
+    },
+    {
+     "item": "video-3-5",
+     "indent": 1,
+     "as": "Vol 3 : Ch 5 : Averages"
+    },
+    {
+     "item": "week-09-why-an-average-is-an-integral",
+     "indent": 2,
+     "as": "why an average is an integral"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-9-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-9-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-9-practice-problems",
+     "indent": 1
+    },
+    {
+     "item": "quiz-9-practice",
+     "indent": 1,
+     "as": "Additional Quiz 9 Practice"
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-09-study-guide",
+     "indent": 1,
+     "as": "WEEK 9 study guide"
+    },
+    {
+     "header": "QUIZ 9 (in Friday lab 10/23)"
+    },
+    {
+     "item": "quiz-9-solutions",
+     "indent": 0,
+     "as": "Quiz 9 solutions"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 10 : TO DO",
+   "week": 10,
+   "items": [
+    {
+     "text": "Midterm Calculus Survey 2",
+     "indent": 0,
+     "note": "Closed survey"
+    },
+    {
+     "item": "week-10-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 10"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-3-6",
+     "indent": 1,
+     "as": "Vol 3 : Ch 6 : Centroids & Centers"
+    },
+    {
+     "item": "watching-guide-3-6",
+     "indent": 2,
+     "as": "watching guide 3.6"
+    },
+    {
+     "item": "week-10-why-center-of-mass-is-an-average",
+     "indent": 2,
+     "as": "why center of mass is an average"
+    },
+    {
+     "item": "video-3-7",
+     "indent": 1,
+     "as": "Vol 3 : Ch 7 : Moments of Inertia"
+    },
+    {
+     "item": "watching-guide-3-7",
+     "indent": 2,
+     "as": "watching guide 3.7"
+    },
+    {
+     "item": "video-3-10",
+     "indent": 1,
+     "as": "Vol 3 : Ch 10 : Probability & Integration"
+    },
+    {
+     "item": "week-10-probability",
+     "indent": 2,
+     "as": "probability?!"
+    },
+    {
+     "item": "video-3-11",
+     "indent": 1,
+     "as": "Vol 3 : Ch 11 : Multiple Random Variables"
+    },
+    {
+     "item": "watching-guide-3-11",
+     "indent": 2,
+     "as": "watching guide 3.11"
+    },
+    {
+     "header": "OPTIONAL BONUS CONTENT"
+    },
+    {
+     "item": "video-3-8",
+     "indent": 1,
+     "as": "Vol 3 : Ch 8 : The Inertia Matrix"
+    },
+    {
+     "item": "video-3-9",
+     "indent": 1,
+     "as": "Vol 3 : Ch 9 : Solid Body Mechanics"
+    },
+    {
+     "item": "video-3-12",
+     "indent": 1,
+     "as": "Vol 3 : Ch 12 : Covariance Matrices"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-10-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-10-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-10-practice-problems",
+     "indent": 1
+    },
+    {
+     "item": "quiz-10-practice",
+     "indent": 1,
+     "as": "Additional Quiz 10 practice"
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-10-study-guide",
+     "indent": 1,
+     "as": "WEEK 10 study guide"
+    },
+    {
+     "header": "QUIZ 10 (in Friday lab 10/30)"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 11 : TO DO",
+   "week": 11,
+   "items": [
+    {
+     "item": "week-11-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 11"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-3-13",
+     "indent": 1,
+     "as": "Vol 3 : Ch 13 : Cylindrical Coordinates"
+    },
+    {
+     "item": "watching-guide-3-13",
+     "indent": 2,
+     "as": "watching guide 3.13"
+    },
+    {
+     "item": "video-3-14",
+     "indent": 1,
+     "as": "Vol 3 : Ch 14 : Spherical Coordinates"
+    },
+    {
+     "item": "watching-guide-3-14",
+     "indent": 2,
+     "as": "watching guide 3.14"
+    },
+    {
+     "item": "video-3-15",
+     "indent": 1,
+     "as": "Vol 3 : Ch 15 : Changes of Variables"
+    },
+    {
+     "item": "watching-guide-3-15",
+     "indent": 2,
+     "as": "watching guide 3.15"
+    },
+    {
+     "item": "video-3-16",
+     "indent": 1,
+     "as": "Vol 3 : Ch 16 : Choosing Coordinates"
+    },
+    {
+     "item": "watching-guide-3-16",
+     "indent": 2,
+     "as": "watching guide 3.16"
+    },
+    {
+     "item": "video-3-17",
+     "indent": 1,
+     "as": "Vol 3 : Ch 17 : Surface Integrals"
+    },
+    {
+     "item": "watching-guide-3-17",
+     "indent": 2,
+     "as": "watching guide 3.17"
+    },
+    {
+     "header": "OPTIONAL BONUS CONTENT"
+    },
+    {
+     "item": "video-3-18",
+     "indent": 1,
+     "as": "Vol 3 : Ch 18 : Gaussians Redux"
+    },
+    {
+     "item": "video-3-19",
+     "indent": 1,
+     "as": "Vol 3 : Ch 19 : Data & Dimension"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-11-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-11-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-11-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-11-study-guide",
+     "indent": 1,
+     "as": "WEEK 11 study guide"
+    },
+    {
+     "header": "QUIZ 11 (in Friday lab 11/6)"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 12 : TO DO",
+   "week": 12,
+   "items": [
+    {
+     "item": "week-12-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 12"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-4-1",
+     "indent": 1,
+     "as": "Vol 4 : Ch 1 : Fields"
+    },
+    {
+     "item": "watching-guide-4-1",
+     "indent": 2,
+     "as": "watching guide 4.1"
+    },
+    {
+     "item": "video-4-2",
+     "indent": 1,
+     "as": "Vol 4 : Ch 2 : Path Integrals"
+    },
+    {
+     "item": "watching-guide-4-2",
+     "indent": 2,
+     "as": "watching guide 4.2"
+    },
+    {
+     "item": "video-4-3",
+     "indent": 1,
+     "as": "Vol 4 : Ch 3 : Integrating 1-Forms"
+    },
+    {
+     "item": "watching-guide-4-3",
+     "indent": 2,
+     "as": "watching guide 4.3"
+    },
+    {
+     "item": "video-4-4",
+     "indent": 1,
+     "as": "Vol 4 : Ch 4 : Independence of Path"
+    },
+    {
+     "item": "watching-guide-4-4",
+     "indent": 2,
+     "as": "watching guide 4.4"
+    },
+    {
+     "item": "video-4-5",
+     "indent": 1,
+     "as": "Vol 4 : Ch 5 : Work, Circulation, & Flux"
+    },
+    {
+     "item": "watching-guide-4-5",
+     "indent": 2,
+     "as": "watching guide 4.5"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-12-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-12-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-12-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-12-study-guide",
+     "indent": 1,
+     "as": "WEEK 12 study guide"
+    },
+    {
+     "header": "QUIZ 12 (in Friday lab 11/13)"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 13 : TO DO",
+   "week": 13,
+   "items": [
+    {
+     "item": "week-13-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 13"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-4-6",
+     "indent": 1,
+     "as": "Vol 4 : Ch 6 : Green's Theorem"
+    },
+    {
+     "item": "watching-guide-4-6",
+     "indent": 2,
+     "as": "watching guide 4.6"
+    },
+    {
+     "item": "video-4-7",
+     "indent": 1,
+     "as": "Vol 4 : Ch 7 : Grad, Curl, & Div"
+    },
+    {
+     "item": "watching-guide-4-7",
+     "indent": 2,
+     "as": "watching guide 4.7"
+    },
+    {
+     "item": "video-4-8",
+     "indent": 1,
+     "as": "Vol 4 : Ch 8 : Differential Forms in 3-D"
+    },
+    {
+     "item": "watching-guide-4-8",
+     "indent": 2,
+     "as": "watching guide 4.8"
+    },
+    {
+     "header": "PrepQuiz"
+    },
+    {
+     "item": "week-13-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-13-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-13-practice-problems",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-13-study-guide",
+     "indent": 1,
+     "as": "WEEK 13 study guide"
+    },
+    {
+     "header": "QUIZ 13 (in Friday lab 11/20)"
+    }
+   ]
+  },
+  {
+   "name": "WEEK 14 : TO DO",
+   "week": 14,
+   "items": [
+    {
+     "item": "week-14-outline-learning-objectives",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : WEEK 14"
+    },
+    {
+     "header": "Video Lectures"
+    },
+    {
+     "item": "video-4-9",
+     "indent": 1,
+     "as": "Vol 4 : Ch 9 : Integrating 2-Forms"
+    },
+    {
+     "item": "watching-guide-4-9",
+     "indent": 2,
+     "as": "watching guide 4.9"
+    },
+    {
+     "item": "week-14-the-four-ways-to-compute-a-flux-integral",
+     "indent": 2,
+     "as": "the four ways to compute a flux integral"
+    },
+    {
+     "item": "video-4-10",
+     "indent": 1,
+     "as": "Vol 4 : Ch 10 : Gauss's Theorem"
+    },
+    {
+     "item": "watching-guide-4-10",
+     "indent": 2,
+     "as": "watching guide 4.10"
+    },
+    {
+     "item": "video-4-11",
+     "indent": 1,
+     "as": "Vol 4 : Ch 11 : Stokes' Theorem"
+    },
+    {
+     "item": "watching-guide-4-11",
+     "indent": 2,
+     "as": "watching guide 4.11"
+    },
+    {
+     "item": "video-4-12",
+     "indent": 1,
+     "as": "Vol 4 : Ch 12 : Which Theorem When?"
+    },
+    {
+     "header": "PrepQuiz (note the due date!)"
+    },
+    {
+     "item": "week-14-prepquiz-first-pass",
+     "indent": 1
+    },
+    {
+     "item": "week-14-prepquiz-second-pass",
+     "indent": 1
+    },
+    {
+     "header": "Practice Problems"
+    },
+    {
+     "item": "week-14-practice-problems",
+     "indent": 1
+    },
+    {
+     "item": "week-14-additional-quiz-practice",
+     "indent": 1
+    },
+    {
+     "header": "Study Guide"
+    },
+    {
+     "item": "week-14-study-guide",
+     "indent": 1,
+     "as": "WEEK 14 study guide"
+    },
+    {
+     "header": "QUIZ 14 (in Friday lab 12/4) (last Quiz)"
+    }
+   ]
+  },
+  {
+   "name": "THE END",
+   "week": 15,
+   "items": [
+    {
+     "item": "outline-learning-objectives-the-end",
+     "indent": 0,
+     "as": "Outline & Learning Objectives : the End"
+    },
+    {
+     "header": "Video Lectures (the end of the story?)"
+    },
+    {
+     "item": "video-4-15",
+     "indent": 1,
+     "as": "Vol 4 : Ch 15 : Forms & Data"
+    },
+    {
+     "item": "video-4-interlude",
+     "indent": 1,
+     "as": "Vol 4 : INTERLUDE"
+    },
+    {
+     "header": "OPTIONAL APPENDICES"
+    },
+    {
+     "item": "video-4-13",
+     "indent": 1,
+     "as": "Vol 4 : Ch 13 : Forms & Fluids"
+    },
+    {
+     "item": "video-4-14",
+     "indent": 1,
+     "as": "Vol 4 : Ch 14 : Forms & Electromagnetics"
+    },
+    {
+     "item": "video-4-16",
+     "indent": 1,
+     "as": "Vol 4 : Ch 16 : Differential Forms in n-D"
+    },
+    {
+     "item": "video-4-17",
+     "indent": 1,
+     "as": "Vol 4 : Ch 17 : Calculus Redux"
+    },
+    {
+     "item": "video-4-18",
+     "indent": 1,
+     "as": "Vol 4 : Ch 18 : Stokes' Theorem Redux"
+    },
+    {
+     "header": "PrepQuiz"
+    }
+   ]
+  },
+  {
+   "name": "RESOURCES",
+   "week": null,
+   "items": [
+    {
+     "item": "calcstar-blue-custom-gpt-tutor",
+     "indent": 0,
+     "as": "CALCSTAR⭐BLUE🔵 -- custom GPT tutor"
+    },
+    {
+     "item": "link-prof-gs-calc-blue-guide",
+     "indent": 1
+    },
+    {
+     "text": "MARKDOWNBLUE.md",
+     "indent": 1,
+     "note": "Copyrighted textbook. Not included here, get it from Canvas."
+    },
+    {
+     "header": "CALC BLUE COMIC BOOK (pdf)"
+    },
+    {
+     "text": "CALCBLUEVOL1.pdf",
+     "indent": 1,
+     "note": "Copyrighted textbook. Not included here, get it from Canvas."
+    },
+    {
+     "text": "CALCBLUEVOL2.pdf",
+     "indent": 1,
+     "note": "Copyrighted textbook. Not included here, get it from Canvas."
+    },
+    {
+     "text": "CALCBLUEVOL3.pdf",
+     "indent": 1,
+     "note": "Copyrighted textbook. Not included here, get it from Canvas."
+    },
+    {
+     "header": "OTHER REFERENCES"
+    },
+    {
+     "item": "math-1400-review-resources",
+     "indent": 0,
+     "as": "MATH 1400 REVIEW RESOURCES"
+    },
+    {
+     "item": "link-kats-amazing-notes",
+     "indent": 0
+    },
+    {
+     "item": "link-daphnes-super-slides",
+     "indent": 0
+    },
+    {
+     "item": "link-annas-awesome-notes",
+     "indent": 0
+    }
+   ]
+  }
+ ],
+ "announcements": [
+  {
+   "date": "2026-10-27",
+   "title": "Quiz 9 results",
+   "by": "Andrew Cooper",
+   "page": "quiz-9-results"
+  },
+  {
+   "date": "2026-10-20",
+   "title": "Quiz 8 Results",
+   "by": "Aaron Anderson",
+   "page": "quiz-8-results"
+  },
+  {
+   "date": "2026-10-13",
+   "title": "Quiz 7 results",
+   "by": "Andrew Cooper",
+   "page": "quiz-7-results"
+  },
+  {
+   "date": "2026-10-12",
+   "title": "And now for something completely differential... (Second Meme Assignment)",
+   "by": "Aaron Anderson",
+   "page": "and-now-for-something-completely-differential-second-meme-assignment"
+  },
+  {
+   "date": "2026-10-07",
+   "title": "Reflection Exercise",
+   "by": "Brett Frankel",
+   "page": "reflection-exercise"
+  },
+  {
+   "date": "2026-09-30",
+   "title": "Quiz 5 Results",
+   "by": "Brett Frankel",
+   "page": "quiz-5-results"
+  },
+  {
+   "date": "2026-09-30",
+   "title": "Midsemester Feedback Survey",
+   "by": "Andrew Cooper",
+   "page": "midsemester-feedback-survey"
+  },
+  {
+   "date": "2026-09-25",
+   "title": "Quiz 4 Results",
+   "by": "Marc Muhleisen",
+   "page": "quiz-4-results"
+  },
+  {
+   "date": "2026-09-21",
+   "title": "Week 5 Quiz Information",
+   "by": "Aaron Anderson",
+   "page": "week-5-quiz-information"
+  },
+  {
+   "date": "2026-09-20",
+   "title": "In the meme time...",
+   "by": "Brett Frankel",
+   "page": "in-the-meme-time"
+  },
+  {
+   "date": "2026-09-08",
+   "title": "Quiz 2 results",
+   "by": "Andrew Cooper",
+   "page": "quiz-2-results"
+  },
+  {
+   "date": "2026-09-03",
+   "title": "Quiz 2 / recitation locations",
+   "by": "Andrew Cooper",
+   "page": "quiz-2-recitation-locations"
+  },
+  {
+   "date": "2026-09-01",
+   "title": "Quiz 1 results",
+   "by": "Brett Frankel",
+   "page": "quiz-1-results"
+  },
+  {
+   "date": "2026-08-28",
+   "title": "recitations",
+   "by": "Andrew Cooper",
+   "page": "recitations"
+  },
+  {
+   "date": "2026-08-28",
+   "title": "Quiz 1 Recap and Recitation Rules",
+   "by": "Aaron Anderson",
+   "page": "quiz-1-recap-and-recitation-rules"
+  },
+  {
+   "date": "2026-08-27",
+   "title": "Quiz this Friday 08/28",
+   "by": "Marc Muhleisen",
+   "page": "quiz-this-friday-08-28"
+  },
+  {
+   "date": "2026-08-22",
+   "title": "welcome to MATH 1410!",
+   "by": "Andrew Cooper",
+   "page": "welcome-to-math-1410"
+  }
+ ],
+ "admin": [
+  "syllabus",
+  "october-reflection-exercise"
+ ]
+}

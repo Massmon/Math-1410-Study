@@ -1,0 +1,38 @@
+<p>For integration in single variable calculus, you most likely spent <strong>a lot of time</strong> figuring out antiderivatives. This is because of the Fundamental Theorem of Calculus:</p>
+<p class="indent"><strong>FTC. </strong>The integral <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mtext> </mtext><mi>d</mi><mi>x</mi></mstyle></mrow><annotation encoding="application/x-tex">\displaystyle\int_a^bf(x)\ dx</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:2.511em;vertical-align:-0.9119em;"></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.4445em;position:relative;top:-0.0011em;">∫</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.599em;"><span style="top:-1.7881em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span><span style="top:-3.8129em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9119em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord mathnormal">d</span><span class="mord mathnormal">x</span></span></span></span>  can be computed by means of an antiderivative.</p>
+<p>The point is: the thing we're interested in -- the thing that has meaning -- is a weird limit of Riemann sums. If we didn't have the FTC, it would be almost impossible to get a numerical value for any integral. </p>
+<p>The FTC is so central to integration in one variable that many students (not you, of course) think that the FTC is the <strong>definition</strong> of the definite integral.</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/upZ46LIM6kk" title="Calculus BLUE video upZ46LIM6kk"></iframe><a href="https://www.youtube.com/watch?v=upZ46LIM6kk">Open on YouTube</a></div></div>
+<p>We're in the same position for multiple integrals. A multiple integral <em><strong>is</strong></em> the limit of some Riemann sums (of areas/volumes/hypervolumes of rectangles/boxes/hyperboxes). (There's a slight error in the definition given in Chapter 1.3--the boxes don't necessarily need to all be the same size. But this is a detail you don't have to worry about, and in fact <em>should not</em> worry about.) But that's not so useful if we want to actually get a numerical value.</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/qv3GzyemweM" title="Calculus BLUE video qv3GzyemweM"></iframe><a href="https://www.youtube.com/watch?v=qv3GzyemweM">Open on YouTube</a></div></div>
+<p><em>Guido Fubini to the rescue!</em></p>
+<p><img alt="Portrait of Guido Fubini" loading="lazy" src="{{root}}assets/img/fubini.jpeg" width="243"/>  </p>
+<p class="indent"><strong>Fubini's Theorem.</strong> Multiple integrals can be computed by means of iterated ("partial") integrals.</p>
+<p>Since an iterated integral is nothing more than a bunch of single-variable integrals, carefully carried out, we can use Fubini's Theorem and the FTC to compute a whole lot of multiple integrals. Here's a summary of that:</p>
+<table>
+<tbody>
+<tr>
+<td></td>
+<td>
+<p>what we care about</p>
+<p>(the "real" thing)</p>
+</td>
+<td>how it's defined</td>
+<td>how we compute it</td>
+</tr>
+<tr>
+<td>single-variable</td>
+<td>definite integral</td>
+<td rowspan="2">limit of Riemann sums</td>
+<td>FTC: find an antiderivative</td>
+</tr>
+<tr>
+<td>multivariable</td>
+<td>multiple integral</td>
+<td>Fubini's Theorem: compute an iterated integral</td>
+</tr>
+</tbody>
+</table>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/qv3GzyemweM" title="Calculus BLUE video qv3GzyemweM"></iframe><a href="https://www.youtube.com/watch?v=qv3GzyemweM">Open on YouTube</a></div></div>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/-0l7PA_A1mE" title="Calculus BLUE video -0l7PA_A1mE"></iframe><a href="https://www.youtube.com/watch?v=-0l7PA_A1mE">Open on YouTube</a></div></div>
+<p>Okay, but how do we come up with the iterated integral that corresponds to a given multiple integral?</p>

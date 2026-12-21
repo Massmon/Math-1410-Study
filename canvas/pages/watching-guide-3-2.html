@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Watching guide 3.2: The Fubini Theorem | MATH 1410 study site</title>
+<link rel="icon" href="../../assets/favicon.svg"><link rel="stylesheet" href="../../assets/katex/katex.min.css">
+<link rel="stylesheet" href="../../assets/style.css"></head>
+<body data-root="../../"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-video" viewBox="0 0 20 20"><rect x="2" y="4" width="16" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.3 7.4v5.2l4.4-2.6z" fill="currentColor"/></symbol>
+<symbol id="i-page" viewBox="0 0 20 20"><path d="M3 4.5h5.2c1 0 1.8.8 1.8 1.8v10c0-1-.8-1.7-1.8-1.7H3zM17 4.5h-5.2c-1 0-1.8.8-1.8 1.8v10c0-1 .8-1.7 1.8-1.7H17z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="i-pdf" viewBox="0 0 20 20"><path d="M5 2.5h6.5L16 7v10.5H5zM11.5 2.5V7H16M7.8 11h5.4M7.8 14h5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="i-image" viewBox="0 0 20 20"><rect x="2.5" y="4" width="15" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 14l4-4 3 3 2.5-2.5L17 14.5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="i-link" viewBox="0 0 20 20"><path d="M8 5H4v11h11v-4M11 4h5v5M16 4l-7 7" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="i-lock" viewBox="0 0 20 20"><rect x="4" y="9" width="12" height="8" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M6.8 9V6.5a3.2 3.2 0 016.4 0V9" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="i-dl" viewBox="0 0 20 20"><path d="M10 3v9M6.2 8.6L10 12.4l3.8-3.8M4 16.5h12" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</defs></svg><a class="skip" href="#main">Skip to content</a>
+<header class="top"><button class="menu" aria-expanded="false" aria-controls="side">Menu</button><a class="brand" href="../../index.html">MATH 1410 <span>study site</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search the site" aria-label="Search the site" autocomplete="off"><div id="hits" hidden></div></div></header>
+<div class="layout"><nav id="side" class="side" aria-label="Course"><ul><li><a href="../../index.html">Home</a></li></ul><h2>By week</h2><ul class="weeks"><li><a href="../../weeks/week-01.html"><b>1</b> Points &amp; Vectors</a></li><li><a href="../../weeks/week-02.html"><b>2</b> Vector Calculus</a></li><li><a href="../../weeks/week-03.html"><b>3</b> Matrix Algebra</a></li><li><a href="../../weeks/week-04.html"><b>4</b> Linear Transformations</a></li><li><a href="../../weeks/week-05.html"><b>5</b> The Derivative</a></li><li><a href="../../weeks/week-06.html"><b>6</b> Differentiation</a></li><li><a href="../../weeks/week-07.html"><b>7</b> Approximation</a></li><li><a href="../../weeks/week-08.html"><b>8</b> Optimization</a></li><li><a href="../../weeks/week-09.html" aria-current=page><b>9</b> Integrals &amp; Averages</a></li><li><a href="../../weeks/week-10.html"><b>10</b> Mass &amp; Probability</a></li><li><a href="../../weeks/week-11.html"><b>11</b> Changing Coordinates</a></li><li><a href="../../weeks/week-12.html"><b>12</b> Path Integrals</a></li><li><a href="../../weeks/week-13.html"><b>13</b> Differential Forms</a></li><li><a href="../../weeks/week-14.html"><b>14</b> The Fundamental Theorem</a></li><li><a href="../../weeks/the-end.html"><b></b> The End (epilogue)</a></li></ul><h2>For exams</h2><ul><li><a href="../../practice.html">Quizzes &amp; practice</a></li><li><a href="../../final-review.html">Final exam review</a></li></ul><h2 class="t-canvas">Canvas only</h2><ul><li><a href="../../canvas/index.html">All Canvas modules</a></li><li><a href="../../canvas/pages/syllabus.html">Syllabus</a></li><li><a href="../../canvas/announcements.html">Announcements</a></li></ul><h2 class="t-kat">Kat only</h2><ul><li><a href="../../kat/index.html">All of Kat's notes</a></li></ul></nav>
+<main id="main"><nav class="crumbs" aria-label="Breadcrumb"><a href="../../weeks/week-09.html">Week 9</a></nav><p class="tag canvas">Canvas</p><h1>Watching guide 3.2: The Fubini Theorem</h1><div class="prose"><p>For integration in single variable calculus, you most likely spent <strong>a lot of time</strong> figuring out antiderivatives. This is because of the Fundamental Theorem of Calculus:</p>
+<p class="indent"><strong>FTC. </strong>The integral <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true" scriptlevel="0"><msubsup><mo>∫</mo><mi>a</mi><mi>b</mi></msubsup><mi>f</mi><mo stretchy="false">(</mo><mi>x</mi><mo stretchy="false">)</mo><mtext> </mtext><mi>d</mi><mi>x</mi></mstyle></mrow><annotation encoding="application/x-tex">\displaystyle\int_a^bf(x)\ dx</annotation></semantics></math></span><span aria-hidden="true" class="katex-html"><span class="katex-base"><span class="katex-strut" style="height:2.511em;vertical-align:-0.9119em;"></span><span class="mop"><span class="mop op-symbol large-op" style="margin-right:0.4445em;position:relative;top:-0.0011em;">∫</span><span class="msupsub"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:1.599em;"><span style="top:-1.7881em;margin-left:-0.4445em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">a</span></span></span><span style="top:-3.8129em;margin-right:0.05em;"><span class="pstrut" style="height:2.7em;"></span><span class="katex-sizing reset-size6 size3 mtight"><span class="mord mathnormal mtight">b</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.9119em;"><span></span></span></span></span></span></span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mopen">(</span><span class="mord mathnormal">x</span><span class="mclose">)</span><span class="mspace"> </span><span class="mord mathnormal">d</span><span class="mord mathnormal">x</span></span></span></span>  can be computed by means of an antiderivative.</p>
+<p>The point is: the thing we're interested in -- the thing that has meaning -- is a weird limit of Riemann sums. If we didn't have the FTC, it would be almost impossible to get a numerical value for any integral. </p>
+<p>The FTC is so central to integration in one variable that many students (not you, of course) think that the FTC is the <strong>definition</strong> of the definite integral.</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/upZ46LIM6kk" title="Calculus BLUE video upZ46LIM6kk"></iframe><a href="https://www.youtube.com/watch?v=upZ46LIM6kk">Open on YouTube</a></div></div>
+<p>We're in the same position for multiple integrals. A multiple integral <em><strong>is</strong></em> the limit of some Riemann sums (of areas/volumes/hypervolumes of rectangles/boxes/hyperboxes). (There's a slight error in the definition given in Chapter 1.3--the boxes don't necessarily need to all be the same size. But this is a detail you don't have to worry about, and in fact <em>should not</em> worry about.) But that's not so useful if we want to actually get a numerical value.</p>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/qv3GzyemweM" title="Calculus BLUE video qv3GzyemweM"></iframe><a href="https://www.youtube.com/watch?v=qv3GzyemweM">Open on YouTube</a></div></div>
+<p><em>Guido Fubini to the rescue!</em></p>
+<p><img alt="Portrait of Guido Fubini" loading="lazy" src="../../assets/img/fubini.jpeg" width="243"/>  </p>
+<p class="indent"><strong>Fubini's Theorem.</strong> Multiple integrals can be computed by means of iterated ("partial") integrals.</p>
+<p>Since an iterated integral is nothing more than a bunch of single-variable integrals, carefully carried out, we can use Fubini's Theorem and the FTC to compute a whole lot of multiple integrals. Here's a summary of that:</p>
+<table>
+<tbody>
+<tr>
+<td></td>
+<td>
+<p>what we care about</p>
+<p>(the "real" thing)</p>
+</td>
+<td>how it's defined</td>
+<td>how we compute it</td>
+</tr>
+<tr>
+<td>single-variable</td>
+<td>definite integral</td>
+<td rowspan="2">limit of Riemann sums</td>
+<td>FTC: find an antiderivative</td>
+</tr>
+<tr>
+<td>multivariable</td>
+<td>multiple integral</td>
+<td>Fubini's Theorem: compute an iterated integral</td>
+</tr>
+</tbody>
+</table>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/qv3GzyemweM" title="Calculus BLUE video qv3GzyemweM"></iframe><a href="https://www.youtube.com/watch?v=qv3GzyemweM">Open on YouTube</a></div></div>
+<div class="center"><div class="video"><iframe allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/-0l7PA_A1mE" title="Calculus BLUE video -0l7PA_A1mE"></iframe><a href="https://www.youtube.com/watch?v=-0l7PA_A1mE">Open on YouTube</a></div></div>
+<p>Okay, but how do we come up with the iterated integral that corresponds to a given multiple integral?</p></div><aside class="same"><h2>Same chapter</h2><div class="cell canvas"><p class="who">Canvas</p><ul class="reslist"><li class="res"><svg class="icon" aria-hidden="true"><use href="#i-video"/></svg><div class="res-main"><a class="res-title" href="https://www.youtube.com/watch?v=8A4Ly4rulTI&amp;list=PL8erL0pXF3JaJdUcmc_PeGV-vG5z87BkD" target=_blank rel=noopener>The Fubini Theorem</a><p class="meta">YouTube playlist</p></div></li></ul></div><div class="cell kat"><p class="who">Kat</p><ul class="reslist"><li class="res"><svg class="icon" aria-hidden="true"><use href="#i-pdf"/></svg><div class="res-main"><a class="res-title" href="../../files/kat/notebook/vol-3/W09-kat-notebook-vol3-ch02-the-fubini-theorem.pdf" target=_blank rel=noopener>The Fubini Theorem</a><p class="meta">PDF, 2 pages, 1.8 MB</p></div><a class="dl" href="../../files/kat/notebook/vol-3/W09-kat-notebook-vol3-ch02-the-fubini-theorem.pdf" download aria-label="Download The Fubini Theorem"><svg class="icon" aria-hidden="true"><use href="#i-dl"/></svg><span>Download</span></a></li></ul></div></aside><nav class="pn" aria-label="Pages"><a href="week-09-outline-learning-objectives.html">&larr; Topics &amp; learning objectives</a><a href="watching-guide-3-3.html">Watching guide 3.3 &rarr;</a></nav></main></div>
+<footer>Student-made study archive. Not run by or affiliated with Penn, the Math Department or Canvas. Course material belongs to the MATH 1410 instructors, and the notes belong to Kat.</footer>
+<script src="../../assets/search-index.js" defer></script><script src="../../assets/app.js" defer></script></body></html>
